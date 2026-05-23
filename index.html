@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日本基督教団 軽井沢追分教会 | 森の聖堂</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            tertiary: "#0d1d1d",
+            "on-tertiary-fixed-variant": "#394a4a",
+            "on-tertiary-fixed": "#0e1e1e",
+            "tertiary-fixed-dim": "#b8caca",
+            "secondary-container": "#d1e5d5",
+            "surface-variant": "#e4e2e2",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#b8cbbc",
+            "surface-container-highest": "#e4e2e2",
+            "on-surface-variant": "#4f4540",
+            "on-surface": "#1b1c1c",
+            "primary-fixed-dim": "#dfc0b4",
+            "primary-container": "#3e2b23",
+            "on-secondary-fixed": "#0e1f15",
+            "surface-container-low": "#f5f3f3",
+            "primary-fixed": "#fcdcd0",
+            "on-tertiary-container": "#899a9a",
+            "outline-variant": "#d3c3be",
+            "surface-container-high": "#e9e8e7",
+            secondary: "#516356",
+            "inverse-primary": "#dfc0b4",
+            "surface-bright": "#fbf9f8",
+            surface: "#fbf9f8",
+            "surface-dim": "#dbdad9",
+            "secondary-fixed": "#d4e7d8",
+            outline: "#817470",
+            "on-primary": "#ffffff",
+            "tertiary-fixed": "#d4e6e5",
+            "inverse-surface": "#303030",
+            "surface-container": "#efeded",
+            "on-primary-fixed": "#281810",
+            error: "#ba1a1a",
+            "on-secondary-fixed-variant": "#394b3f",
+            "on-primary-container": "#ad9186",
+            "on-secondary-container": "#55675a",
+            "on-secondary": "#ffffff",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#715950",
+            "on-background": "#1b1c1c",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed-variant": "#574239",
+            background: "#fbf9f8",
+            primary: "#271710",
+            "on-error-container": "#93000a",
+            "tertiary-container": "#223232",
+            "inverse-on-surface": "#f2f0f0"
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px"
+          },
+          spacing: {
+            "section-gap": "120px",
+            gutter: "24px",
+            "safe-margin": "64px",
+            "element-gap": "24px"
+          },
+          fontFamily: {
+            "body-lg": ["Manrope", "Noto Serif JP"],
+            "body-md": ["Manrope", "Noto Serif JP"],
+            "headline-lg-mobile": ["Noto Serif JP"],
+            "headline-lg": ["Noto Serif JP"],
+            "headline-display": ["Noto Serif JP"],
+            "label-sm": ["Manrope", "Noto Serif JP"]
+          },
+          fontSize: {
+            "body-lg": ["18px", { lineHeight: "1.8", fontWeight: "400" }],
+            "body-md": ["16px", { lineHeight: "1.7", fontWeight: "400" }],
+            "headline-lg-mobile": ["24px", { lineHeight: "1.3", fontWeight: "500" }],
+            "headline-lg": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+            "headline-display": ["48px", { lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "500" }],
+            "label-sm": ["12px", { lineHeight: "1.5", letterSpacing: "0.1em", fontWeight: "600" }]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #fbf9f8;
+      color: #271710;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+      vertical-align: middle;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease-out;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .parallax-bg {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    /* Hero: force white text on mobile (body color would otherwise inherit) */
+    #hero .hero-content,
+    #hero .hero-content h1,
+    #hero .hero-content p,
+    #hero .hero-content span {
+      color: #ffffff;
+    }
+    #hero .hero-divider {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+
+  <!-- Top Navigation -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20">
+    <div class="max-w-[1200px] mx-auto px-gutter py-4 flex justify-between items-center">
+      <a class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary tracking-widest uppercase" href="#">
+        Karuizawa Oiwake Church
+      </a>
+      <div class="hidden md:flex gap-8 items-center">
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">教会案内</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">礼拝・集会</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">初めての方へ</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">音楽礼拝</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">結婚式</a>
+        <a class="bg-primary text-on-primary px-6 py-2 transition-transform active:scale-95" href="#">お問い合わせ</a>
+      </div>
+      <button class="md:hidden text-primary" id="menuToggle" type="button" aria-label="メニューを開く">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="fixed inset-0 bg-surface z-[60] flex flex-col items-center justify-center gap-8 translate-x-full transition-transform duration-500 md:hidden" id="mobileMenu">
+    <button class="absolute top-6 right-6 text-primary" id="closeMenu" type="button" aria-label="メニューを閉じる">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <a class="font-headline-lg text-primary" href="#">教会案内</a>
+    <a class="font-headline-lg text-primary" href="#">礼拝・集会</a>
+    <a class="font-headline-lg text-primary" href="#">初めての方へ</a>
+    <a class="font-headline-lg text-primary" href="#">音楽礼拝</a>
+    <a class="font-headline-lg text-primary" href="#">結婚式</a>
+    <a class="bg-primary text-on-primary px-10 py-3 mt-4" href="#">お問い合わせ</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden" id="hero">
+      <div class="absolute inset-0 z-0">
+        <img
+          alt="森の中に佇む歴史ある軽井沢追分教会の外観"
+          class="w-full h-full object-cover grayscale-[0.2]"
+          id="heroImage"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuB293CBzE9Jp5ve_cRQYdQSp6GVAFbF00DBgS4vzerwXKvjX73VCHCZL_T6F-m275nbcEh0QVq-CbZevxugIZEGsDoTGFrJHDvfyU2IbDIme_xUd3mLLLOq4RQeyvAGjqCtr4RZMcaxtJ2WAiSgEdkvv6vkDrjcuR3tLDfsBBBLHAYZQdMqbozxzqZHKVyYMwfRZsvB8rOwoy28DxOYXLrRZxyli24kJphrnJfzIiweD52-oI3jtWAOxV_smAl1WvByp9hzcM22A3Xh"
+        >
+        <div class="absolute inset-0 bg-primary/20 backdrop-sepia-[0.1]"></div>
+      </div>
+      <div class="hero-content relative z-10 text-center text-white px-gutter max-w-4xl">
+        <span class="font-label-sm text-label-sm uppercase tracking-[0.3em] mb-6 block text-white opacity-90">森の聖堂</span>
+        <h1 class="font-headline-display text-[28px] leading-relaxed sm:text-[36px] md:text-headline-display mb-8 text-white">
+          森の静寂。<br>魂が安らぐ場所。
+        </h1>
+        <p class="font-body-lg text-base sm:text-body-lg mb-12 max-w-xl mx-auto text-white opacity-90">
+          主日礼拝は毎週日曜日 午後2:30から。<br>どなたでもお気軽にお越しください。
+        </p>
+        <div class="hero-divider w-[1px] h-24 mx-auto animate-pulse" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="py-12 bg-surface-container-low px-safe-margin reveal" aria-labelledby="news-heading">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-8">
+          <div class="flex items-center gap-6">
+            <h2 class="font-headline-lg text-headline-lg whitespace-nowrap" id="news-heading">教会からのお知らせ</h2>
+            <div class="hidden md:block w-[1px] h-8 bg-outline-variant" aria-hidden="true"></div>
+          </div>
+          <div class="flex-grow space-y-4">
+            <a class="group flex flex-col md:flex-row md:items-center gap-2 md:gap-8 border-b border-outline-variant/30 pb-4 transition-colors hover:border-primary" href="#">
+              <span class="font-label-sm text-primary/60">2024.05.20</span>
+              <span class="font-body-md text-on-surface hover:text-primary transition-colors flex-grow">次週の聖書朗読箇所と讃美歌のご案内</span>
+              <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+            </a>
+            <a class="group flex flex-col md:flex-row md:items-center gap-2 md:gap-8 border-b border-outline-variant/30 pb-4 transition-colors hover:border-primary" href="#">
+              <span class="font-label-sm text-primary/60">2024.05.12</span>
+              <span class="font-body-md text-on-surface hover:text-primary transition-colors flex-grow">【初夏】森の音楽礼拝のスケジュールを更新しました</span>
+              <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+            </a>
+          </div>
+          <div class="mt-4 md:mt-0">
+            <a class="inline-flex items-center gap-2 font-label-sm text-label-sm uppercase tracking-widest hover:gap-4 transition-all" href="#">
+              一覧を見る <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid Services Section -->
+    <section class="py-section-gap bg-surface-container px-safe-margin" aria-labelledby="services-heading">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="text-center mb-16 reveal">
+          <span class="font-label-sm text-label-sm text-primary/60 uppercase tracking-widest block mb-4">教会の歩み</span>
+          <h2 class="font-headline-lg text-headline-lg" id="services-heading">礼拝と集い</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto">
+
+          <!-- Sunday Service -->
+          <div class="md:col-span-8 group relative overflow-hidden bg-primary text-on-primary p-12 flex flex-col justify-end reveal h-[400px]">
+            <img
+              alt="礼拝堂の窓から差し込む光"
+              class="absolute inset-0 w-full h-full object-cover opacity-40 transition-transform duration-1000 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu8PZRr_0B8Zw28C5WBxIHtBCt0DbKT-Sd1yycN6d8vzSwQ33ljLpJtyLaCY1inQidXpNKcwd5RnXttCQwEz-8XnIOdFsHGOM814S7LoYzdAh5BwOvC37joo2-VqWroPh-VSOFqJUnizummLE1AY6ozEd6p_xRgGGjSWv5LN-f1nt7irGlRFmkQvyvgFg_bSXW7PXilCYtVxbZ_zxNRxGV03Jq_6HjxW6O_eJoChBbVPQ1eO1QLvbbIcEpNjIB4Fv0PZak1G365JMo"
+            >
+            <div class="relative z-10">
+              <h3 class="font-headline-lg text-headline-lg mb-4">日曜礼拝</h3>
+              <p class="font-body-md mb-6 max-w-md">毎週日曜 14:30。多言語対応のコミュニティで、共に祈りと黙想の時間を。</p>
+              <button class="border border-on-primary px-8 py-3 hover:bg-on-primary hover:text-primary transition-colors uppercase font-label-sm tracking-widest" type="button">予定を見る</button>
+            </div>
+          </div>
+
+          <!-- Music Ministry -->
+          <div class="md:col-span-4 group relative overflow-hidden bg-primary text-on-primary p-10 flex flex-col justify-end reveal h-[400px]">
+            <img
+              alt="音楽礼拝"
+              class="absolute inset-0 w-full h-full object-cover opacity-40 transition-transform duration-1000 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuALjW-Ra-BZIg6_3stLBK9vM3aVNNldInBa_xLCEd5pyjoGQZ_rFgZFe3GjZJFmQqkXmHJEMp8sOeyI40SP7XeFWRuvoXJ27ktxWA7AvT44qWgYOwVboR4bkGwdJdiNoiNGTyn3F3oNFsxcwE2se-31LaMeKDskSw-RNb0XIDPAx0uNWMVA9sMcB4BHvvXCRl1NGshf-2iz49Y5ylvsmAudvltgdZivPnU6hqp55HFvThzyPf48C6Ist52r__QRwDbXmQtl-ZPYcTPV"
+            >
+            <div class="relative z-10">
+              <span class="material-symbols-outlined text-4xl mb-4 text-on-primary">piano</span>
+              <h3 class="font-headline-lg text-headline-lg mb-4">音楽礼拝</h3>
+              <p class="font-body-md mb-6">歴史あるオルガンの音色が、森の響きと共に時を超えた旋律を奏でます。</p>
+              <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group" href="#">
+                詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Weddings -->
+          <div class="md:col-span-4 group relative overflow-hidden bg-primary text-on-primary p-10 flex flex-col justify-end reveal h-[400px]">
+            <img
+              alt="結婚式"
+              class="absolute inset-0 w-full h-full object-cover opacity-40 transition-transform duration-1000 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuALChf92Uj7jJC2A7uOQnS3pR8_vsaBjcCQuXsASaRSU0BgIxESUpalo2UkK34EU3SW4iYknxY2fvRhal0MhGj4qfPzCWq_MYwVTD38B6iyRRv9DmwQI3fDh0-Lzqxf6p0BXz1zfL5rxzMtMsIrYAlLygBAAJW5A0PfHNO0Ju8ClNMA3M59KCDFTvVADA1InhZHKTVvE3LLavEzwmY3yd5qwAKJTQpkbnJC1zJBbG8dwF1e40ieemX8mwlH-ITjWQqSeOgpLUSpZnQF"
+            >
+            <div class="relative z-10">
+              <h3 class="font-headline-lg text-headline-lg mb-4">結婚式</h3>
+              <p class="font-body-md mb-6">森の静寂に見守られ、厳かな雰囲気の中で歩み始めるお二人の門出。</p>
+              <a class="font-label-sm text-label-sm uppercase tracking-widest underline underline-offset-8" href="#">お問い合わせ</a>
+            </div>
+          </div>
+
+          <!-- For Visitors -->
+          <div class="md:col-span-8 bg-surface-container-high p-12 flex flex-col md:flex-row gap-8 items-center reveal h-[400px]">
+            <div class="md:w-1/2">
+              <h3 class="font-headline-lg text-headline-lg mb-4">初めての方へ</h3>
+              <p class="font-body-md text-on-surface-variant">教会が初めての方も、安心してお過ごしいただけるようご案内いたします。</p>
+            </div>
+            <div class="md:w-1/2 h-full overflow-hidden">
+              <img
+                alt="温かみのある木の玄関"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNTYLc2Cdy8oPFtt6owPWhMcpZCtK8X3JEV3UUIBOwCq8cVDz2-HFfBp9Y2Ib2BVeZzlR47D9A3FaYfr22LULU5KCmHhDw6jxBg_2KuOUMR6Nlhri597QobzRg64ytW2jeMRcqGby-54Kxg7K7KdoHJqvR3lyMMnoTPNMAlQETGUfYfgXNcEKzhs9tM0tCgvrGc4od_hpb-WIQYi9zLYn7ZUBNiAd4fFluclEYO-8qWZCAhhfDOui7OfUZ8IEVTx-nOxX80_0qx5LL"
+              >
+            </div>
+          </div>
+
+          <!-- Funerals -->
+          <div class="md:col-span-6 group relative overflow-hidden bg-tertiary text-on-tertiary p-12 flex flex-col justify-end reveal h-[400px]">
+            <img
+              alt="葬儀の様子"
+              class="absolute inset-0 w-full h-full object-cover opacity-50 transition-transform duration-1000 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida/ADBb0ujoJ10J9vzqEM61q0-_Qm0VBODD6C7pwUHlPFC04g5DIv8b73RH7i5jWAKpyGDyVUvcDoQcibNbxPmlAlBT9DpBKUepv1dZvBtBXJTYURkq4-8fN9NsW3-pI3pET-oQpeZfJ04uGmia82AuxxeGNPPGj87paCQWLx4pXMzskoPCrWbweRtjqXlWd0IKsWQOBHfXQ5UNzqy6Ws-DGRkyAaGvRcFHkcGYFFnkONTUV5xHZBTPrGm6dl6tSDU"
+            >
+            <div class="relative z-10">
+              <h3 class="font-headline-lg text-headline-lg mb-4">葬儀</h3>
+              <p class="font-body-md mb-6 max-w-md">大切な方との最後のお別れを、森の静寂の中で厳かに、そして心温まる形でお手伝いいたします。</p>
+              <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group" href="#">
+                詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Children's Church -->
+          <div class="md:col-span-6 group relative overflow-hidden bg-surface-container-highest p-12 flex flex-col md:flex-row gap-8 items-center reveal h-[400px]">
+            <div class="md:w-1/2 relative z-10">
+              <h3 class="font-headline-lg text-headline-lg mb-4">子どもの教会</h3>
+              <p class="font-body-md text-on-surface-variant">光あふれる温かな空間で、子どもたちが自由にのびのびと過ごせる場所を提供しています。</p>
+            </div>
+            <div class="md:w-1/2 h-full overflow-hidden relative z-10">
+              <img
+                alt="子どもの教会の様子"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida/ADBb0uga4QRyvKLLzicQ936pmHvIdfWuiUfMEM2nVWqwurlVVbR4AMj81Nb2miphfnPLIWd-wwwUftjdb8dqlxWB-KQ90y0G9OwBjKJgTiK4wJapiYAEtKtOHejUjhR8JZ_qd9038I32DSY3SL7dy8STB0zOCsuYRHQaMH6sSWSfxt_upRIPFAs-jND5PsUiN15rdtgB_eD-OL2cdOO3r-C_ZW497qC_sJpZYq3R8yVKKhlrn51sbpQR5RB8nret"
+              >
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Church Section -->
+    <section class="py-section-gap bg-surface px-safe-margin" aria-labelledby="about-heading">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="text-center mb-16 reveal">
+          <span class="font-label-sm text-label-sm text-primary/60 uppercase tracking-widest block mb-4">追分の森で</span>
+          <h2 class="font-headline-lg text-headline-lg" id="about-heading">教会の案内</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+          <article class="reveal">
+            <div class="aspect-[3/2] overflow-hidden mb-6">
+              <img
+                alt="牧師のご挨拶"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxNIqsXCzbvGVGAJFQN_Sa2JdVOOymsr4zAp98Pi7PylEAI-8J8v4lS_4lLT3b0_hC_y8wv7jz545wMX9rfPeJrjWNQ5GX5c5oZcAv5StrOK3lAVgOtRRJU8FgPVAHQsYz-yyr0mmlSFKQRv2sQrS1H6Omzbog7jDCS1QYRs0AIyifTQWsPLdWMsNHe-AUiUzLqiInfD-Ls6tVAi8NuERwU7OJSgT9wVkelkf4Q3Ke3rIUv0OGF79O27smRKj6Ia_J_rl0RcnypYSV"
+              >
+            </div>
+            <h3 class="font-headline-lg text-headline-lg-mobile mb-4">牧師のご挨拶</h3>
+            <p class="font-body-md text-on-surface-variant mb-6">追分教会の歩みと、皆様へのメッセージをお伝えします。</p>
+            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="#">
+              詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
+            </a>
+          </article>
+
+          <article class="reveal">
+            <div class="aspect-[3/2] overflow-hidden mb-6">
+              <img
+                alt="季刊誌「風がなる時」"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlI8HmRufS9llrI3cNVfsBOyoPEGOsmeZ2vgh_qEtVCXYULYWSKLgh5b7XQ-rC4SBrcCluplXpNZLwmfoHEMVwRRvQoH46L2q4T5YiRwyP4fiB5wY_0_zCZ6Flq1HzVtXYLyyRu-hgRX9utt01IpPY0F3O-cWLaGv8l3veo7NFK79Gaw3TlNh_pmzt0zAb__xt9hMGqdlxqNPCZJaYFQXYtx9vxT4XoHYC3-mD-VJk45LrT2G-dOphZIpTtJ_uKaRZhY5q3qEL2mbW"
+              >
+            </div>
+            <h3 class="font-headline-lg text-headline-lg-mobile mb-4">季刊誌「風がなる時」</h3>
+            <p class="font-body-md text-on-surface-variant mb-6">教会の息吹を伝える季刊誌。これまでのバックナンバーもご覧いただけます。</p>
+            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="#">
+              バックナンバーを読む <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
+            </a>
+          </article>
+
+          <article class="reveal">
+            <div class="aspect-[3/2] overflow-hidden mb-6">
+              <img
+                alt="追分教会のパイプオルガン"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuALdkWgbeO4QsKgjErQvoEmCo_Iwl11flthh6wQy9PPUz8h6AgyZEJgTQCImpRCe9QhHLvf7hg7JQFH3wiQ2p7mrbpBNNWTo-EDg0ZIkbzQEE3w4wfZEtChmwo_y1V-dGInVGxwyLyhjmzqzignLh-Q-W20bR2EI_OkBApdoxfKeiRz8WR0b1jyx6qFp4GXxq2L2wyL2CXQ2WTuFI7uanxGKtpaPrufvl0rkuEWJAhggyeYl39HebM7qHJaGXtGM5LJGJlWj0UovhZV"
+              >
+            </div>
+            <h3 class="font-headline-lg text-headline-lg-mobile mb-4">追分教会のパイプオルガン</h3>
+            <p class="font-body-md text-on-surface-variant mb-6">1993年に設置された、森の響きを奏でる美しいオルガンのご紹介です。</p>
+            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="#">
+              詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Access Section -->
+    <section class="py-section-gap px-safe-margin bg-surface-container-low text-on-surface" aria-labelledby="access-heading">
+      <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <h2 class="font-headline-lg text-headline-lg mb-8 text-primary" id="access-heading">アクセス</h2>
+          <address class="space-y-6 opacity-90 font-body-md not-italic">
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary">location_on</span>
+              <p>〒389-0115 長野県北佐久郡軽井沢町追分51-37</p>
+            </div>
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary">call</span>
+              <p>+81 (0) 267-45-1234</p>
+            </div>
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-primary">print</span>
+              <p>+81 (0) 267-45-5678</p>
+            </div>
+          </address>
+          <button class="mt-12 bg-primary text-on-primary px-10 py-4 font-label-sm tracking-widest hover:opacity-90 transition-opacity uppercase" type="button">
+            お問い合わせ
+          </button>
+        </div>
+        <div class="h-[450px] relative reveal">
+          <img
+            alt="軽井沢周辺の地図"
+            class="w-full h-full object-cover grayscale opacity-80"
+            data-location="Karuizawa"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV3Q2TtxUAqnykdDjadJIPvyXbG3GTAjnC68geXIlnCZiDLuRa18iS8ZPwOE9js-9CblVnd1SOmPEGCDJvMi6R_troNuvthWvNbI9y6enc_RoKqNZcD4lyNxxgBdfTP8XtWGZ4UbjuPbIO1vLJEeMgGiZnTsTOWeA0w305AqaQM7PwqOLQ22ogNF27QRVMRnjubGDQDTKjItTQuysaLcgLbiKumnSQzBChSVOUeMKUMQKvdvCziEegAXbb6pPzQkaBKpfYbOUCVINp"
+          >
+          <div class="absolute inset-0 border border-primary/20 m-6" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary py-section-gap px-safe-margin border-t border-on-primary/10">
+    <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-start gap-element-gap">
+      <div class="flex flex-col gap-6">
+        <h3 class="font-headline-lg text-on-primary tracking-widest uppercase">Karuizawa Oiwake Church</h3>
+        <p class="font-body-md text-surface-variant/60 max-w-sm">日本キリスト教団 軽井沢追分教会。静かな追分の森に佇む祈りの場です。</p>
+      </div>
+      <div class="grid grid-cols-2 gap-x-24 gap-y-8">
+        <div class="flex flex-col gap-4">
+          <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Navigation</span>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">アクセスマップ</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">プライバシーポリシー</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">お問い合わせ</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">礼拝時間</a>
+        </div>
+        <div class="flex flex-col gap-4">
+          <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Follow Us</span>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">Instagram</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">Facebook</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">メルマガ配信</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-[1200px] mx-auto mt-24 pt-12 border-t border-on-primary/10 text-center">
+      <p class="font-body-md text-surface-variant/40">© Karuizawa Oiwake Church. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const observerOptions = { threshold: 0.1 };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("active");
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    const menuToggle = document.getElementById("menuToggle");
+    const closeMenu = document.getElementById("closeMenu");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuToggle.addEventListener("click", () => {
+      mobileMenu.classList.remove("translate-x-full");
+    });
+
+    closeMenu.addEventListener("click", () => {
+      mobileMenu.classList.add("translate-x-full");
+    });
+
+    const heroImage = document.getElementById("heroImage");
+    window.addEventListener("scroll", () => {
+      const scrolled = window.pageYOffset;
+      if (heroImage) {
+        heroImage.style.transform = `translateY(${scrolled * 0.3}px)`;
+      }
+    });
+  </script>
+</body>
+</html>
