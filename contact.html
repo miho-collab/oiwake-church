@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | 日本キリスト教団 軽井沢追分教会</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            tertiary: "#0d1d1d",
+            "on-tertiary-fixed-variant": "#394a4a",
+            "on-tertiary-fixed": "#0e1e1e",
+            "tertiary-fixed-dim": "#b8caca",
+            "secondary-container": "#d1e5d5",
+            "surface-variant": "#e4e2e2",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#b8cbbc",
+            "surface-container-highest": "#e4e2e2",
+            "on-surface-variant": "#4f4540",
+            "on-surface": "#1b1c1c",
+            "primary-fixed-dim": "#dfc0b4",
+            "primary-container": "#3e2b23",
+            "on-secondary-fixed": "#0e1f15",
+            "surface-container-low": "#f5f3f3",
+            "primary-fixed": "#fcdcd0",
+            "on-tertiary-container": "#899a9a",
+            "outline-variant": "#d3c3be",
+            "surface-container-high": "#e9e8e7",
+            secondary: "#516356",
+            "inverse-primary": "#dfc0b4",
+            "surface-bright": "#fbf9f8",
+            surface: "#fbf9f8",
+            "surface-dim": "#dbdad9",
+            "secondary-fixed": "#d4e7d8",
+            outline: "#817470",
+            "on-primary": "#ffffff",
+            "tertiary-fixed": "#d4e6e5",
+            "inverse-surface": "#303030",
+            "surface-container": "#efeded",
+            "on-primary-fixed": "#281810",
+            error: "#ba1a1a",
+            "on-secondary-fixed-variant": "#394b3f",
+            "on-primary-container": "#ad9186",
+            "on-secondary-container": "#55675a",
+            "on-secondary": "#ffffff",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#715950",
+            "on-background": "#1b1c1c",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed-variant": "#574239",
+            background: "#fbf9f8",
+            primary: "#271710",
+            "on-error-container": "#93000a",
+            "tertiary-container": "#223232",
+            "inverse-on-surface": "#f2f0f0"
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px"
+          },
+          spacing: {
+            "section-gap": "120px",
+            gutter: "24px",
+            "safe-margin": "64px",
+            "element-gap": "24px"
+          },
+          fontFamily: {
+            "body-lg": ["Manrope", "Noto Serif JP"],
+            "body-md": ["Manrope", "Noto Serif JP"],
+            "headline-lg-mobile": ["Noto Serif JP"],
+            "headline-lg": ["Noto Serif JP"],
+            "headline-display": ["Noto Serif JP"],
+            "label-sm": ["Manrope", "Noto Serif JP"]
+          },
+          fontSize: {
+            "body-lg": ["18px", { lineHeight: "1.8", fontWeight: "400" }],
+            "body-md": ["16px", { lineHeight: "1.7", fontWeight: "400" }],
+            "headline-lg-mobile": ["24px", { lineHeight: "1.3", fontWeight: "500" }],
+            "headline-lg": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+            "headline-display": ["48px", { lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "500" }],
+            "label-sm": ["12px", { lineHeight: "1.5", letterSpacing: "0.1em", fontWeight: "600" }]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #fbf9f8;
+      color: #271710;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+      vertical-align: middle;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease-out;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .contact-form input,
+    .contact-form textarea {
+      border-color: #d3c3be;
+      background-color: #ffffff;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #271710;
+      --tw-ring-color: #271710;
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+
+  <!-- Top Navigation -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-gutter py-4 flex justify-between items-center">
+      <a class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary tracking-widest uppercase" href="index.html">
+        Karuizawa Oiwake Church
+      </a>
+      <div class="hidden md:flex gap-8 items-center">
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="about.html">教会案内</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#services">礼拝・集会</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="faq.html">初めての方へ</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#services">音楽礼拝</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="wedding.html">結婚式</a>
+        <a class="bg-primary text-on-primary px-6 py-2 transition-transform active:scale-95 ring-2 ring-primary ring-offset-2" href="contact.html" aria-current="page">お問い合わせ</a>
+      </div>
+      <button class="md:hidden text-primary" id="menuToggle" type="button" aria-label="メニューを開く">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="fixed inset-0 bg-surface z-[60] flex flex-col items-center justify-center gap-8 translate-x-full transition-transform duration-500 md:hidden" id="mobileMenu">
+    <button class="absolute top-6 right-6 text-primary" id="closeMenu" type="button" aria-label="メニューを閉じる">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <a class="font-headline-lg text-primary" href="about.html">教会案内</a>
+    <a class="font-headline-lg text-primary" href="index.html#services">礼拝・集会</a>
+    <a class="font-headline-lg text-primary" href="faq.html">初めての方へ</a>
+    <a class="font-headline-lg text-primary" href="index.html#services">音楽礼拝</a>
+    <a class="font-headline-lg text-primary" href="wedding.html">結婚式</a>
+    <a class="bg-primary text-on-primary px-10 py-3 mt-4" href="contact.html">お問い合わせ</a>
+  </div>
+
+  <main class="pt-[72px]">
+    <!-- Breadcrumb -->
+    <nav aria-label="パンくずリスト" class="bg-surface-container border-b border-outline-variant/20">
+      <ol class="max-w-[1200px] mx-auto px-4 sm:px-gutter py-3 flex flex-wrap items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+        <li><a class="hover:text-primary transition-colors" href="index.html">ホーム</a></li>
+        <li aria-hidden="true" class="text-outline">/</li>
+        <li class="text-primary" aria-current="page">お問い合わせ</li>
+      </ol>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="relative min-h-[40vh] md:min-h-[360px] flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img
+          alt="教会の装飾と温かな光"
+          class="w-full h-full object-cover"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu8PZRr_0B8Zw28C5WBxIHtBCt0DbKT-Sd1yycN6d8vzSwQ33ljLpJtyLaCY1inQidXpNKcwd5RnXttCQwEz-8XnIOdFsHGOM814S7LoYzdAh5BwOvC37joo2-VqWroPh-VSOFqJUnizummLE1AY6ozEd6p_xRgGGjSWv5LN-f1nt7irGlRFmkQvyvgFg_bSXW7PXilCYtVxbZ_zxNRxGV03Jq_6HjxW6O_eJoChBbVPQ1eO1QLvbbIcEpNjIB4Fv0PZak1G365JMo"
+        >
+        <div class="absolute inset-0 bg-primary/30"></div>
+      </div>
+      <div class="relative z-10 text-center px-4 sm:px-gutter">
+        <div class="inline-block bg-surface/90 backdrop-blur-sm border border-outline-variant/30 px-10 py-8 md:px-16 md:py-10 rounded-xl">
+          <h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">お問い合わせ</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="bg-secondary-container py-12 md:py-section-gap px-4 sm:px-gutter lg:px-safe-margin reveal" aria-labelledby="contact-form-heading">
+      <div class="max-w-3xl mx-auto">
+        <div class="flex items-start gap-3 mb-8 md:mb-10">
+          <span class="material-symbols-outlined text-secondary text-2xl shrink-0 mt-0.5">church</span>
+          <p class="font-body-md text-body-md text-on-surface leading-relaxed" id="contact-form-heading">
+            ご連絡を頂いてからお返事するまで2〜3日を要しますので、ご了承ください。
+          </p>
+        </div>
+
+        <!-- CF7 差し替え用: この form ブロック全体をショートコードに置き換え可能 -->
+        <form class="contact-form space-y-6 md:space-y-8" action="#" method="post" novalidate aria-label="お問い合わせフォーム（表示のみ）">
+
+          <div>
+            <label class="block font-body-md text-primary mb-2" for="contact-name">お名前（必須）</label>
+            <input
+              class="w-full rounded-lg border-outline-variant px-4 py-3 text-on-surface focus:ring-primary focus:border-primary"
+              id="contact-name"
+              name="your-name"
+              type="text"
+              placeholder="フルネームをご入力ください"
+              autocomplete="name"
+            >
+          </div>
+
+          <div>
+            <label class="block font-body-md text-primary mb-2" for="contact-email">メールアドレス（必須）</label>
+            <input
+              class="w-full rounded-lg border-outline-variant px-4 py-3 text-on-surface focus:ring-primary focus:border-primary"
+              id="contact-email"
+              name="your-email"
+              type="email"
+              placeholder="例：xxxx@example.com"
+              autocomplete="email"
+            >
+          </div>
+
+          <div>
+            <label class="block font-body-md text-primary mb-2" for="contact-tel">電話番号（任意）</label>
+            <input
+              class="w-full rounded-lg border-outline-variant px-4 py-3 text-on-surface focus:ring-primary focus:border-primary"
+              id="contact-tel"
+              name="your-tel"
+              type="tel"
+              placeholder="例：000-0000-0000"
+              autocomplete="tel"
+            >
+          </div>
+
+          <div>
+            <label class="block font-body-md text-primary mb-2" for="contact-message">お問い合わせ内容（必須）</label>
+            <textarea
+              class="w-full rounded-lg border-outline-variant px-4 py-3 text-on-surface min-h-[200px] focus:ring-primary focus:border-primary"
+              id="contact-message"
+              name="your-message"
+              placeholder="ご用件をご記入ください"
+            ></textarea>
+          </div>
+
+          <div class="pt-4 flex justify-center">
+            <button
+              class="bg-secondary text-on-secondary px-20 py-4 rounded-full font-label-sm text-label-sm uppercase tracking-widest hover:opacity-90 active:scale-[0.98] transition-all cursor-default"
+              type="button"
+              title="WordPress（Contact Form 7）導入後に送信可能になります"
+            >
+              送信
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary py-12 md:py-section-gap px-4 sm:px-gutter lg:px-safe-margin border-t border-on-primary/10">
+    <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-start gap-element-gap">
+      <div class="flex flex-col gap-6">
+        <h3 class="font-headline-lg text-on-primary tracking-widest uppercase">Karuizawa Oiwake Church</h3>
+        <p class="font-body-md text-surface-variant/60 max-w-sm">日本キリスト教団 軽井沢追分教会。静かな追分の森に佇む祈りの場です。</p>
+      </div>
+      <div class="grid grid-cols-2 gap-x-12 md:gap-x-24 gap-y-8">
+        <div class="flex flex-col gap-4">
+          <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Navigation</span>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="about.html">教会案内</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="faq.html">初めての方へ</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="wedding.html">結婚式</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="index.html#access">アクセスマップ</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="contact.html">お問い合わせ</a>
+        </div>
+        <div class="flex flex-col gap-4">
+          <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Follow Us</span>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">Instagram</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">Facebook</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">メルマガ配信</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-[1200px] mx-auto mt-16 md:mt-24 pt-8 md:pt-12 border-t border-on-primary/10 text-center">
+      <p class="font-body-md text-surface-variant/40">© Karuizawa Oiwake Church. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const observerOptions = { threshold: 0.1 };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("active");
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    const menuToggle = document.getElementById("menuToggle");
+    const closeMenu = document.getElementById("closeMenu");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuToggle.addEventListener("click", () => {
+      mobileMenu.classList.remove("translate-x-full");
+    });
+
+    closeMenu.addEventListener("click", () => {
+      mobileMenu.classList.add("translate-x-full");
+    });
+
+    document.querySelectorAll("#mobileMenu a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("translate-x-full");
+      });
+    });
+  </script>
+</body>
+</html>

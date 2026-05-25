@@ -134,16 +134,16 @@
   <!-- Top Navigation -->
   <nav class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20">
     <div class="max-w-[1200px] mx-auto px-gutter py-4 flex justify-between items-center">
-      <a class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary tracking-widest uppercase" href="#">
+      <a class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary tracking-widest uppercase" href="index.html">
         Karuizawa Oiwake Church
       </a>
       <div class="hidden md:flex gap-8 items-center">
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">教会案内</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">礼拝・集会</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">初めての方へ</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">音楽礼拝</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">結婚式</a>
-        <a class="bg-primary text-on-primary px-6 py-2 transition-transform active:scale-95" href="#">お問い合わせ</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="about.html">教会案内</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#services">礼拝・集会</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="faq.html">初めての方へ</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#services">音楽礼拝</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="wedding.html">結婚式</a>
+        <a class="bg-primary text-on-primary px-6 py-2 transition-transform active:scale-95" href="contact.html">お問い合わせ</a>
       </div>
       <button class="md:hidden text-primary" id="menuToggle" type="button" aria-label="メニューを開く">
         <span class="material-symbols-outlined">menu</span>
@@ -156,12 +156,12 @@
     <button class="absolute top-6 right-6 text-primary" id="closeMenu" type="button" aria-label="メニューを閉じる">
       <span class="material-symbols-outlined">close</span>
     </button>
-    <a class="font-headline-lg text-primary" href="#">教会案内</a>
-    <a class="font-headline-lg text-primary" href="#">礼拝・集会</a>
-    <a class="font-headline-lg text-primary" href="#">初めての方へ</a>
-    <a class="font-headline-lg text-primary" href="#">音楽礼拝</a>
-    <a class="font-headline-lg text-primary" href="#">結婚式</a>
-    <a class="bg-primary text-on-primary px-10 py-3 mt-4" href="#">お問い合わせ</a>
+    <a class="font-headline-lg text-primary" href="about.html">教会案内</a>
+    <a class="font-headline-lg text-primary" href="index.html#services">礼拝・集会</a>
+    <a class="font-headline-lg text-primary" href="faq.html">初めての方へ</a>
+    <a class="font-headline-lg text-primary" href="index.html#services">音楽礼拝</a>
+    <a class="font-headline-lg text-primary" href="wedding.html">結婚式</a>
+    <a class="bg-primary text-on-primary px-10 py-3 mt-4" href="contact.html">お問い合わせ</a>
   </div>
 
   <main>
@@ -267,15 +267,18 @@
             <div class="relative z-10">
               <h3 class="font-headline-lg text-headline-lg mb-4">結婚式</h3>
               <p class="font-body-md mb-6">森の静寂に見守られ、厳かな雰囲気の中で歩み始めるお二人の門出。</p>
-              <a class="font-label-sm text-label-sm uppercase tracking-widest underline underline-offset-8" href="#">お問い合わせ</a>
+              <a class="font-label-sm text-label-sm uppercase tracking-widest underline underline-offset-8" href="wedding.html#inquiry">お問い合わせ</a>
             </div>
           </div>
 
           <!-- For Visitors -->
-          <div class="md:col-span-8 bg-surface-container-high p-12 flex flex-col md:flex-row gap-8 items-center reveal h-[400px]">
+          <div class="md:col-span-8 bg-surface-container-high p-12 flex flex-col md:flex-row gap-8 items-center reveal h-[400px]" id="first-time">
             <div class="md:w-1/2">
               <h3 class="font-headline-lg text-headline-lg mb-4">初めての方へ</h3>
-              <p class="font-body-md text-on-surface-variant">教会が初めての方も、安心してお過ごしいただけるようご案内いたします。</p>
+              <p class="font-body-md text-on-surface-variant mb-6">教会が初めての方も、安心してお過ごしいただけるようご案内いたします。</p>
+              <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group text-primary" href="faq.html">
+                よくある質問を見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
+              </a>
             </div>
             <div class="md:w-1/2 h-full overflow-hidden">
               <img
@@ -340,7 +343,7 @@
             </div>
             <h3 class="font-headline-lg text-headline-lg-mobile mb-4">牧師のご挨拶</h3>
             <p class="font-body-md text-on-surface-variant mb-6">追分教会の歩みと、皆様へのメッセージをお伝えします。</p>
-            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="#">
+            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="about.html">
               詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
             </a>
           </article>
@@ -398,9 +401,9 @@
               <p>+81 (0) 267-45-5678</p>
             </div>
           </address>
-          <button class="mt-12 bg-primary text-on-primary px-10 py-4 font-label-sm tracking-widest hover:opacity-90 transition-opacity uppercase" type="button">
+          <a class="mt-12 inline-block bg-primary text-on-primary px-10 py-4 font-label-sm tracking-widest hover:opacity-90 transition-opacity uppercase" href="contact.html">
             お問い合わせ
-          </button>
+          </a>
         </div>
         <div class="h-[450px] relative reveal">
           <img
@@ -425,10 +428,13 @@
       <div class="grid grid-cols-2 gap-x-24 gap-y-8">
         <div class="flex flex-col gap-4">
           <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Navigation</span>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">アクセスマップ</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="about.html">教会案内</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="faq.html">初めての方へ</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="wedding.html">結婚式</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="index.html#access">アクセスマップ</a>
           <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">プライバシーポリシー</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">お問い合わせ</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">礼拝時間</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="contact.html">お問い合わせ</a>
+          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="index.html#services">礼拝時間</a>
         </div>
         <div class="flex flex-col gap-4">
           <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Follow Us</span>
@@ -466,6 +472,12 @@
 
     closeMenu.addEventListener("click", () => {
       mobileMenu.classList.add("translate-x-full");
+    });
+
+    document.querySelectorAll("#mobileMenu a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("translate-x-full");
+      });
     });
 
     const heroImage = document.getElementById("heroImage");
