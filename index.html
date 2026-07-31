@@ -880,7 +880,7 @@
         width: 100%;
         min-width: 0;
       }
-      .site-header .flex.md\\:hidden {
+      .site-header .flex.lg\\:hidden {
         flex-shrink: 0;
       }
     }
@@ -908,9 +908,9 @@
 <body class="bg-background text-on-surface">
 <!-- Navigation -->
 <header id="site-header" class="site-header header--solid fixed top-0 left-0 w-full z-50">
-<nav class="flex flex-col gap-5 md:gap-6 w-full px-margin-safe py-6 max-w-[1440px] mx-auto">
-<div class="flex justify-between items-start gap-6 md:gap-10 w-full">
-<a class="header-brand-link inline-flex flex-col w-full max-w-full min-w-0 hover:opacity-90 transition-opacity" href="index.html">
+<nav class="flex flex-col w-full px-margin-safe py-6 max-w-[1440px] mx-auto">
+<div class="flex justify-between items-center gap-6 md:gap-8 w-full">
+<a class="header-brand-link inline-flex flex-col min-w-0 max-w-[22rem] lg:max-w-none hover:opacity-90 transition-opacity" href="index.html">
 <div class="header-brand-row">
 <img
   alt=""
@@ -925,20 +925,7 @@
 </div>
 <span class="header-brand-en font-body-md w-full">The United Church of Christ in Japan<br>Karuizawa Oiwake Church</span>
 </a>
-<div class="hidden md:flex flex-col items-end shrink-0 pt-5">
-<a class="header-contact-btn group inline-flex items-center gap-3 font-label-md text-label-md uppercase tracking-[0.15em] border px-6 py-3 transition-all duration-300" href="contact.html">
-<span>Contact</span>
-<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-</a>
-</div>
-<div class="flex md:hidden items-center gap-4 shrink-0 pt-1">
-<a class="header-mobile-link font-label-md text-label-md uppercase tracking-widest border-b pb-0.5 hover:opacity-70 transition-opacity" href="contact.html">Contact</a>
-<button type="button" id="mobile-nav-toggle" class="mobile-nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
-<span class="header-icon material-symbols-outlined mobile-nav-toggle-icon" aria-hidden="true">menu</span>
-</button>
-</div>
-</div>
-<ul class="hidden md:flex flex-wrap justify-end gap-x-8 lg:gap-x-10 gap-y-4 items-start w-full list-none m-0 p-0">
+<ul class="hidden lg:flex flex-nowrap justify-end gap-x-5 xl:gap-x-8 items-center flex-1 min-w-0 list-none m-0 p-0">
 <li class="site-nav-item relative">
 <a class="site-nav-link hover:opacity-80 transition-opacity" href="about.html">
 <span class="site-nav-ja">教会案内</span>
@@ -1005,8 +992,20 @@
 <span class="site-nav-en">Access</span>
 </a>
 </li>
+<li class="site-nav-item relative">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="contact.html">
+<span class="site-nav-ja">お問い合わせ</span>
+<span class="site-nav-en">Contact</span>
+</a>
+</li>
 </ul>
-<div id="mobile-nav" class="mobile-nav-panel md:hidden" hidden>
+<div class="flex lg:hidden items-center shrink-0">
+<button type="button" id="mobile-nav-toggle" class="mobile-nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
+<span class="header-icon material-symbols-outlined mobile-nav-toggle-icon" aria-hidden="true">menu</span>
+</button>
+</div>
+</div>
+<div id="mobile-nav" class="mobile-nav-panel lg:hidden" hidden>
 <ul class="mobile-nav-list">
 <li class="mobile-nav-item">
 <a class="site-nav-link hover:opacity-80 transition-opacity" href="about.html">
@@ -1072,6 +1071,12 @@
 <a class="site-nav-link hover:opacity-80 transition-opacity" href="index.html#access-section">
 <span class="site-nav-ja">アクセス</span>
 <span class="site-nav-en">Access</span>
+</a>
+</li>
+<li class="mobile-nav-item">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="contact.html">
+<span class="site-nav-ja">お問い合わせ</span>
+<span class="site-nav-en">Contact</span>
 </a>
 </li>
 </ul>
@@ -1609,7 +1614,7 @@ more
       }
     });
 
-    window.matchMedia('(min-width: 768px)').addEventListener('change', (event) => {
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', (event) => {
       if (event.matches && mobileNavOpen) {
         setMobileNavOpen(false);
       }
