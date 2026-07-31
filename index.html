@@ -1,492 +1,1707 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="ja">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>日本基督教団 軽井沢追分教会 | 森の聖堂</title>
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-  <script id="tailwind-config">
+
+<html lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>日本基督教団 軽井沢追分教会 | Karuizawa Oiwake Church</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Noto+Serif+JP:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
     tailwind.config = {
       darkMode: "class",
       theme: {
         extend: {
-          colors: {
-            tertiary: "#0d1d1d",
-            "on-tertiary-fixed-variant": "#394a4a",
-            "on-tertiary-fixed": "#0e1e1e",
-            "tertiary-fixed-dim": "#b8caca",
-            "secondary-container": "#d1e5d5",
-            "surface-variant": "#e4e2e2",
-            "error-container": "#ffdad6",
-            "secondary-fixed-dim": "#b8cbbc",
-            "surface-container-highest": "#e4e2e2",
-            "on-surface-variant": "#4f4540",
-            "on-surface": "#1b1c1c",
-            "primary-fixed-dim": "#dfc0b4",
-            "primary-container": "#3e2b23",
-            "on-secondary-fixed": "#0e1f15",
-            "surface-container-low": "#f5f3f3",
-            "primary-fixed": "#fcdcd0",
-            "on-tertiary-container": "#899a9a",
-            "outline-variant": "#d3c3be",
-            "surface-container-high": "#e9e8e7",
-            secondary: "#516356",
-            "inverse-primary": "#dfc0b4",
-            "surface-bright": "#fbf9f8",
-            surface: "#fbf9f8",
-            "surface-dim": "#dbdad9",
-            "secondary-fixed": "#d4e7d8",
-            outline: "#817470",
-            "on-primary": "#ffffff",
-            "tertiary-fixed": "#d4e6e5",
-            "inverse-surface": "#303030",
-            "surface-container": "#efeded",
-            "on-primary-fixed": "#281810",
-            error: "#ba1a1a",
-            "on-secondary-fixed-variant": "#394b3f",
-            "on-primary-container": "#ad9186",
-            "on-secondary-container": "#55675a",
+          "colors": {
+            "on-tertiary-container": "#b8b7b2",
+            "surface-tint": "#546254",
             "on-secondary": "#ffffff",
-            "on-error": "#ffffff",
-            "on-tertiary": "#ffffff",
-            "surface-tint": "#715950",
-            "on-background": "#1b1c1c",
+            "surface-bright": "#faf9f6",
+            "primary-fixed-dim": "#bbcbba",
+            "tertiary-container": "#484845",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#696255",
+            "inverse-primary": "#bbcbba",
+            "on-primary-container": "#abbaaa",
+            "on-primary-fixed-variant": "#3c4a3d",
+            "secondary-fixed-dim": "#cfc5b6",
+            "primary-fixed": "#d7e7d5",
+            "error": "#ba1a1a",
+            "surface": "#faf9f6",
+            "surface-container-low": "#f4f3f0",
+            "on-secondary-fixed": "#201b12",
+            "on-primary-fixed": "#121e14",
+            "tertiary": "#31322e",
+            "outline": "#747872",
+            "primary-container": "#3d4b3e",
+            "on-background": "#1a1c1a",
+            "tertiary-fixed-dim": "#c8c6c2",
+            "primary": "#273428",
+            "inverse-surface": "#2f312f",
+            "secondary": "#655d51",
             "surface-container-lowest": "#ffffff",
-            "on-primary-fixed-variant": "#574239",
-            background: "#fbf9f8",
-            primary: "#271710",
+            "surface-container": "#efeeeb",
+            "background": "#faf9f6",
+            "surface-dim": "#dbdad7",
+            "secondary-container": "#e9decf",
+            "on-surface-variant": "#434843",
+            "inverse-on-surface": "#f2f1ee",
             "on-error-container": "#93000a",
-            "tertiary-container": "#223232",
-            "inverse-on-surface": "#f2f0f0"
+            "on-tertiary": "#ffffff",
+            "surface-container-high": "#e9e8e5",
+            "outline-variant": "#c4c8c1",
+            "surface-container-highest": "#e3e2e0",
+            "on-error": "#ffffff",
+            "surface-variant": "#e3e2e0",
+            "on-tertiary-fixed": "#1b1c19",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#ece1d2",
+            "on-tertiary-fixed-variant": "#474743",
+            "on-surface": "#1a1c1a",
+            "on-secondary-fixed-variant": "#4c463b",
+            "tertiary-fixed": "#e4e2dd"
           },
-          borderRadius: {
-            DEFAULT: "0.25rem",
-            lg: "0.5rem",
-            xl: "0.75rem",
-            full: "9999px"
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
           },
-          spacing: {
-            "section-gap": "120px",
-            gutter: "24px",
-            "safe-margin": "64px",
-            "element-gap": "24px"
+          "spacing": {
+            "section-gap": "128px",
+            "unit": "8px",
+            "margin-safe": "5vw",
+            "gutter": "32px"
           },
-          fontFamily: {
-            "body-lg": ["Manrope", "Noto Serif JP"],
-            "body-md": ["Manrope", "Noto Serif JP"],
-            "headline-lg-mobile": ["Noto Serif JP"],
-            "headline-lg": ["Noto Serif JP"],
-            "headline-display": ["Noto Serif JP"],
-            "label-sm": ["Manrope", "Noto Serif JP"]
+          "fontFamily": {
+            "label-md": ["Work Sans"],
+            "headline-lg-mobile": ["Libre Caslon Text", "Noto Serif JP"],
+            "headline-lg": ["Libre Caslon Text", "Noto Serif JP"],
+            "headline-sm": ["Libre Caslon Text", "Noto Serif JP"],
+            "headline-md": ["Libre Caslon Text", "Noto Serif JP"],
+            "body-md": ["Work Sans"],
+            "body-lg": ["Work Sans"],
+            "display-lg": ["Libre Caslon Text", "Noto Serif JP"]
           },
-          fontSize: {
-            "body-lg": ["18px", { lineHeight: "1.8", fontWeight: "400" }],
-            "body-md": ["16px", { lineHeight: "1.7", fontWeight: "400" }],
-            "headline-lg-mobile": ["24px", { lineHeight: "1.3", fontWeight: "500" }],
-            "headline-lg": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
-            "headline-display": ["48px", { lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "500" }],
-            "label-sm": ["12px", { lineHeight: "1.5", letterSpacing: "0.1em", fontWeight: "600" }]
+          "fontSize": {
+            "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500"}],
+            "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+            "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+            "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+            "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}]
           }
-        }
-      }
-    };
+        },
+      },
+    }
   </script>
-  <style>
+<style>
     body {
-      background-color: #fbf9f8;
-      color: #271710;
+      background-color: #faf9f6;
+      color: #1a1c1a;
+      -webkit-font-smoothing: antialiased;
     }
     .material-symbols-outlined {
-      font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
-      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
     }
-    .reveal {
+    .editorial-divider {
+      width: 60px;
+      height: 1px;
+      background-color: #747872;
+    }
+    .stagger-in {
       opacity: 0;
-      transform: translateY(30px);
-      transition: all 1s ease-out;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
     }
-    .reveal.active {
+    .stagger-in.visible {
       opacity: 1;
       transform: translateY(0);
     }
-    .parallax-bg {
-      background-attachment: fixed;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
+    .site-nav-link {
+      display: block;
+      text-align: center;
     }
-    /* Hero: force white text on mobile (body color would otherwise inherit) */
-    #hero .hero-content,
-    #hero .hero-content h1,
-    #hero .hero-content p,
-    #hero .hero-content span {
-      color: #ffffff;
+    .site-nav-ja {
+      display: block;
+      font-family: "Libre Caslon Text", "Noto Serif JP", serif;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.3;
     }
-    #hero .hero-divider {
-      background-color: rgba(255, 255, 255, 0.4);
+    .site-nav-en {
+      display: block;
+      margin-top: 0.125rem;
+      font-family: "Work Sans", sans-serif;
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.3;
+      letter-spacing: 0.03em;
+    }
+    .site-nav-item .nav-dropdown {
+      left: 50%;
+      opacity: 0;
+      visibility: hidden;
+      transform: translate(-50%, 10px);
+      transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+    }
+    .site-nav-item:hover .nav-dropdown,
+    .site-nav-item:focus-within .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+    .nav-dropdown {
+      width: max-content;
+      max-width: calc(100vw - 2.5rem);
+      padding: 0.5rem 0;
+    }
+    .nav-dropdown-mid {
+      display: block;
+      padding: 0.45rem 1rem;
+      font-family: "Work Sans", sans-serif;
+      font-size: 15px;
+      line-height: 1.4;
+      color: #273428;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+    }
+    a.nav-dropdown-mid:hover {
+      background-color: #efeeeb;
+    }
+    .nav-dropdown-has-sub > .nav-dropdown-mid {
+      padding-bottom: 0.2rem;
+    }
+    .nav-dropdown-sub {
+      position: static;
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0.25rem;
+    }
+    .nav-dropdown-sub-link {
+      display: block;
+      padding: 0.3rem 1rem 0.3rem 1.75rem;
+      font-family: "Work Sans", sans-serif;
+      font-size: 14px;
+      line-height: 1.4;
+      color: #434843;
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .nav-dropdown-sub-link::before {
+      content: "・";
+      margin-right: 0.15rem;
+    }
+    .nav-dropdown-sub-link:hover {
+      background-color: #efeeeb;
+      color: #273428;
+    }
+    #news-section,
+    #services-section,
+    #access-section {
+      scroll-margin-top: calc(var(--site-header-height, 7rem) + 1rem);
+    }
+    .site-header {
+      transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.4s ease;
+    }
+    .site-header.header--hidden {
+      transform: translateY(-100%);
+      pointer-events: none;
+    }
+    .site-header.header--solid {
+      background-color: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(196, 200, 193, 0.18);
+      box-shadow: none;
+    }
+    #hero-section {
+      padding-top: calc(var(--site-header-height, 7rem) + 2rem);
+      padding-bottom: 2rem;
+    }
+    #top-image-section {
+      background-color: #ffffff;
+      height: 50vw;
+    }
+    .top-image-quote p {
+      text-shadow:
+        0 0 6px rgba(0, 0, 0, 0.9),
+        0 0 14px rgba(0, 0, 0, 0.75),
+        0 0 28px rgba(0, 0, 0, 0.55),
+        0 1px 3px rgba(0, 0, 0, 0.85);
+    }
+    #top-image-layer {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -8%;
+      height: 116%;
+      will-change: transform;
+    }
+    .site-header.header--overlay {
+      background-color: rgba(255, 255, 255, 0.62);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 4px 24px rgba(39, 52, 40, 0.08);
+    }
+    .site-header .header-brand-ja,
+    .site-header .header-brand-en,
+    .site-header .site-nav-ja,
+    .site-header .header-contact-btn,
+    .site-header .header-mobile-link,
+    .site-header .header-icon {
+      color: #273428;
+      transition: color 0.35s ease, border-color 0.35s ease, background-color 0.35s ease;
+    }
+    .site-header .header-brand-en,
+    .site-header .site-nav-en {
+      color: rgba(39, 52, 40, 0.72);
+    }
+    .site-header .header-contact-btn {
+      border-color: rgba(39, 52, 40, 0.35);
+    }
+    .site-header .header-contact-btn:hover {
+      background-color: #273428;
+      color: #faf9f6;
+    }
+    .site-header .header-mobile-link {
+      border-color: rgba(39, 52, 40, 0.35);
+    }
+    .mobile-nav-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+    .mobile-nav-panel {
+      width: 100%;
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transform: translateY(-10px);
+      padding-top: 0;
+      padding-bottom: 0;
+      border-top: 1px solid transparent;
+      transition:
+        max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1),
+        opacity 0.35s ease,
+        transform 0.35s ease,
+        padding 0.35s ease,
+        border-color 0.35s ease;
+      will-change: max-height, opacity, transform;
+    }
+    .mobile-nav-panel.mobile-nav-panel--open {
+      max-height: 100vh;
+      opacity: 1;
+      transform: translateY(0);
+      padding-top: 0.75rem;
+      padding-bottom: 1.25rem;
+      border-top-color: rgba(196, 200, 193, 0.35);
+    }
+    .mobile-nav-panel[hidden] {
+      display: block;
+      max-height: 0;
+      opacity: 0;
+      transform: translateY(-10px);
+      padding-top: 0;
+      padding-bottom: 0;
+      border-top-color: transparent;
+      pointer-events: none;
+    }
+    .mobile-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .mobile-nav-item .site-nav-link {
+      text-align: left;
+    }
+    .mobile-nav-dropdown {
+      list-style: none;
+      margin: 0.65rem 0 0;
+      padding: 0;
+      border-left: 1px solid rgba(196, 200, 193, 0.45);
+    }
+    .mobile-nav-dropdown .nav-dropdown-mid,
+    .mobile-nav-dropdown .nav-dropdown-sub-link {
+      white-space: normal;
+      padding-left: 1rem;
+      padding-right: 0;
+    }
+    .mobile-nav-dropdown .nav-dropdown-sub {
+      padding-bottom: 0;
+    }
+    .mobile-nav-dropdown .nav-dropdown-sub-link {
+      padding-left: 1.5rem;
+    }
+    body.mobile-nav-open {
+      overflow: hidden;
+    }
+    .footer-inner {
+      width: 100%;
+      max-width: 1440px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 2.25rem;
+      padding-bottom: 1.25rem;
+    }
+    .footer-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+    @media (min-width: 768px) {
+      .footer-layout {
+        grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+        gap: 3.5rem;
+      }
+    }
+    .footer-brand-column {
+      min-width: 0;
+    }
+    .footer-brand-column .header-brand-link {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: opacity 0.2s ease;
+    }
+    .footer-brand-column .header-brand-link:hover {
+      opacity: 0.8;
+    }
+    .footer-brand-column .header-brand-row {
+      justify-content: flex-start;
+    }
+    .footer-brand-column .header-brand-en {
+      text-align: left;
+    }
+    .footer-detail-block {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-family: "Work Sans", sans-serif;
+      font-size: 13px;
+      line-height: 1.5;
+      color: rgba(67, 72, 67, 0.88);
+    }
+    .footer-contact-button-wrap {
+      margin-top: 1.25rem;
+      width: auto;
+    }
+    .footer-contact-button-wrap .footer-action-contact {
+      width: auto;
+      justify-content: flex-start;
+    }
+    .footer-brand-column .footer-action-link {
+      margin-top: 1rem;
+      display: inline-block;
+      text-decoration: none;
+      font-family: "Work Sans", sans-serif;
+      font-size: 13px;
+      color: rgba(67, 72, 67, 0.75);
+      transition: color 0.2s ease;
+    }
+    .footer-brand-column .footer-action-link:hover {
+      color: #273428;
+    }
+    .footer-follow-block {
+      margin-top: 0.9rem;
+      display: flex;
+      align-items: flex-start;
+    }
+    .footer-social-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      display: block;
+    }
+    .footer-sitemap {
+      min-width: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    @media (min-width: 768px) {
+      .footer-sitemap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2.25rem;
+      }
+    }
+    .footer-sitemap-col {
+      min-width: 0;
+    }
+    .sitemap-lg {
+      display: block;
+      margin: 0 0 0.95rem;
+      font-family: "Libre Caslon Text", "Noto Serif JP", serif;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #273428;
+    }
+    .sitemap-lg a {
+      color: inherit;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+    .sitemap-lg a:hover {
+      opacity: 0.75;
+    }
+    .sitemap-lg--spaced {
+      margin-top: 1.6rem;
+    }
+    .sitemap-list,
+    .sitemap-sublist {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .sitemap-list > li + li {
+      margin-top: 0.85rem;
+    }
+    .sitemap-list > li > .sitemap-sublist {
+      margin-top: 0.5rem;
+      margin-bottom: 0.15rem;
+    }
+    .sitemap-sublist > li + li {
+      margin-top: 0.35rem;
+    }
+    .sitemap-md {
+      display: block;
+      font-family: "Work Sans", sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: #434843;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .sitemap-md::before {
+      content: "- ";
+    }
+    .sitemap-md:hover {
+      color: #273428;
+    }
+    .sitemap-sm {
+      display: flex;
+      align-items: flex-start;
+      font-family: "Work Sans", sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.45;
+      color: rgba(67, 72, 67, 0.62);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .sitemap-sm::before {
+      content: "・";
+      margin-right: 0.15rem;
+    }
+    .sitemap-sm:hover {
+      color: #273428;
+    }
+    .footer-action-contact {
+      width: auto;
+      flex-shrink: 0;
+      padding: 0.625rem 1.25rem;
+    }
+    .site-footer .header-contact-btn {
+      color: #273428;
+      border-color: rgba(39, 52, 40, 0.35);
+    }
+    .site-footer .header-contact-btn:hover {
+      background-color: #273428;
+      color: #faf9f6;
+    }
+    .footer-copyright {
+      padding-top: 1.5rem;
+      text-align: center;
+    }
+    @media (max-width: 767px) {
+      .footer-inner {
+        width: 100%;
+        max-width: 1440px;
+      }
+      .footer-layout {
+        gap: 2rem;
+      }
+      .footer-brand-column .header-brand-link {
+        align-items: flex-start;
+      }
+      .footer-brand-column .header-brand-row {
+        justify-content: flex-start;
+      }
+      .footer-brand-column .header-brand-en,
+      .footer-brand-column,
+      .footer-detail-block {
+        text-align: left;
+      }
+      .footer-contact-button-wrap {
+        width: auto;
+      }
+      .footer-brand-column .footer-action-link {
+        margin-top: 1.2rem;
+      }
+      .footer-follow-block {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+    .header-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .header-brand-logo {
+      width: calc((22px + 28px) * 1.2);
+      height: calc((22px + 28px) * 1.2);
+      flex-shrink: 0;
+      object-fit: contain;
+    }
+    .header-brand-link {
+      max-width: 100%;
+      min-width: 0;
+    }
+    .header-brand-ja-line {
+      max-width: 100%;
+    }
+    .header-brand-ja--org,
+    .header-brand-ja--church {
+      display: block;
+      line-height: 1.2;
+    }
+    .header-brand-ja--org {
+      font-size: 22px;
+    }
+    .header-brand-ja--church {
+      font-size: 28px;
+      margin-left: 0;
+    }
+    .header-brand-en {
+      display: block;
+      margin-top: 0.1rem;
+      letter-spacing: 0.007em;
+      font-family: math;
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1;
+      max-width: 100%;
+      white-space: normal;
+    }
+    .hero-title {
+      font-size: 24px;
+      line-height: 1.5;
+    }
+    .news-card {
+      position: relative;
+    }
+    .news-card-link {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      background: #ffffff;
+      border: 1px solid #c4c8c1;
+      overflow: hidden;
+      position: relative;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .news-card-link:hover {
+      border-color: rgba(39, 52, 40, 0.35);
+      box-shadow: 0 10px 28px rgba(39, 52, 40, 0.08);
+    }
+    .news-card-thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #efeeeb;
+    }
+    .news-card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .news-card-link:hover .news-card-thumb img {
+      transform: scale(1.04);
+    }
+    .news-card-date {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      display: flex;
+      align-items: stretch;
+      gap: 0.5rem;
+      color: #faf9f6;
+      font-family: "Work Sans", sans-serif;
+      line-height: 1.1;
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+    }
+    .news-card-date-bar {
+      width: 2px;
+      background: #faf9f6;
+      flex-shrink: 0;
+    }
+    .news-card-date-text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .news-card-date-year {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+    }
+    .news-card-date-md {
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+    .news-card-content {
+      padding: 1.25rem 1.25rem 2.75rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .news-card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .news-card-tag {
+      font-family: "Work Sans", sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      padding: 0.35rem 0.75rem;
+      background: #273428;
+      color: #faf9f6;
+      border-radius: 9999px;
+      line-height: 1.2;
+    }
+    .news-card-title {
+      font-family: "Libre Caslon Text", "Noto Serif JP", serif;
+      font-size: 18px;
+      line-height: 1.45;
+      color: #273428;
+      font-weight: 400;
+    }
+    .news-card-more {
+      position: absolute;
+      right: -0.35rem;
+      bottom: -0.35rem;
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 50%;
+      background: #d7e7d5;
+      border: 1px solid #c4c8c1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #273428;
+      font-family: "Work Sans", sans-serif;
+      font-size: 9px;
+      letter-spacing: 0.1em;
+      text-transform: lowercase;
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+      pointer-events: none;
+    }
+    .news-card-link:hover .news-card-more {
+      background: #273428;
+      color: #faf9f6;
+      border-color: #273428;
+    }
+    .news-card-more .material-symbols-outlined {
+      font-size: 17px;
+      margin-bottom: -2px;
+    }
+    .news-grid {
+      gap: 2rem 1.75rem;
+    }
+    .news-section-label {
+      font-family: "Work Sans", sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      line-height: 1.2;
+      color: #655d51;
+      text-transform: uppercase;
+      margin: 0 0 0.5rem;
+    }
+    .news-section-title {
+      font-family: "Libre Caslon Text", "Noto Serif JP", serif;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 400;
+      color: #273428;
+      margin: 0 0 2rem;
+    }
+    .service-card {
+      height: 100%;
+      width: 100%;
+    }
+    .service-card-header {
+      flex-shrink: 0;
+    }
+    .service-card-body {
+      margin-top: auto;
+      padding-top: 1.5rem;
+    }
+    .service-card-wrap {
+      display: flex;
+    }
+    @media (min-width: 1024px) {
+      .news-grid {
+        gap: 2.5rem 2rem;
+      }
+    }
+    @media (max-width: 767px) {
+      .site-header .px-margin-safe,
+      .site-footer .px-margin-safe {
+        padding-left: max(1.25rem, 5vw);
+        padding-right: max(1.25rem, 5vw);
+      }
+      .site-header nav {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+      }
+      main #hero-section {
+        padding-top: calc(var(--site-header-height, 7rem) + 1.25rem);
+        padding-bottom: 1.25rem;
+      }
+      main .hero-title,
+      main #hero-headline h1 {
+        font-size: 18px !important;
+        line-height: 1.5;
+        margin-bottom: 0;
+      }
+      main #top-image-section {
+        height: clamp(18rem, 85vw, 30rem);
+      }
+      main #top-image-section #top-image-layer {
+        top: -18%;
+        height: 136%;
+        left: -8%;
+        width: 116%;
+      }
+      main #top-image-section img {
+        object-position: 42% 52%;
+        transform: scale(1.2);
+        transform-origin: center center;
+      }
+      main #top-image-section .font-headline-sm {
+        font-size: 20px;
+      }
+      main #top-image-section .font-label-md {
+        font-size: 12px;
+      }
+      main #top-image-section .absolute.bottom-12 {
+        bottom: 1.25rem;
+      }
+      main #top-image-section .top-image-quote {
+        top: 1.25rem;
+        max-width: 14rem;
+      }
+      main #top-image-section .top-image-quote .font-body-md {
+        font-size: 12px;
+        line-height: 1.55;
+      }
+      main #top-image-section .top-image-quote .font-label-md {
+        font-size: 11px;
+        margin-bottom: 0.5rem;
+      }
+      main .py-section-gap {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+      }
+      main .pt-section-gap {
+        padding-top: 3rem;
+      }
+      main .font-headline-lg,
+      main .text-headline-lg {
+        font-size: 28px;
+      }
+      main .font-headline-sm,
+      main .text-headline-sm {
+        font-size: 20px;
+      }
+      main .font-headline-md,
+      main .text-headline-md {
+        font-size: 24px;
+      }
+      main .font-body-md,
+      main .text-body-md {
+        font-size: 14px;
+      }
+      main .font-body-lg,
+      main .text-body-lg {
+        font-size: 16px;
+      }
+      main .font-label-md,
+      main .text-label-md {
+        font-size: 12px;
+      }
+      main .service-card {
+        padding: 1.25rem;
+      }
+      main .service-card-body {
+        padding-top: 1rem;
+      }
+      main .mb-16 {
+        margin-bottom: 2rem;
+      }
+      main .gap-gutter,
+      main .grid.gap-gutter {
+        gap: 1rem;
+      }
+      main #services-cards,
+      main .grid.gap-6 {
+        gap: 1rem;
+      }
+      main .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 1.25rem;
+      }
+      footer .py-16 {
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+      }
+      footer > .flex {
+        width: 100%;
+        min-width: 0;
+      }
+      .site-header .flex.md\\:hidden {
+        flex-shrink: 0;
+      }
+    }
+    @media (max-width: 430px) {
+      .site-header .header-brand-ja--org,
+      .site-footer .header-brand-ja--org {
+        font-size: 20px;
+      }
+      .site-header .header-brand-ja--church,
+      .site-footer .header-brand-ja--church {
+        font-size: 26px;
+      }
+      .site-header .header-brand-en,
+      .site-footer .header-brand-en {
+        font-size: 12px;
+      }
+      .site-header .header-brand-logo,
+      .site-footer .header-brand-logo {
+        width: calc((20px + 26px) * 1.2);
+        height: calc((20px + 26px) * 1.2);
+      }
     }
   </style>
 </head>
-<body class="font-body-md text-body-md overflow-x-hidden">
-
-  <!-- Top Navigation -->
-  <nav class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20">
-    <div class="max-w-[1200px] mx-auto px-gutter py-4 flex justify-between items-center">
-      <a class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary tracking-widest uppercase" href="index.html">
-        Karuizawa Oiwake Church
-      </a>
-      <div class="hidden md:flex gap-8 items-center">
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="about.html">教会案内</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#services">礼拝・集会</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="faq.html">初めての方へ</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#services">音楽礼拝</a>
-        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="wedding.html">結婚式</a>
-        <a class="bg-primary text-on-primary px-6 py-2 transition-transform active:scale-95" href="contact.html">お問い合わせ</a>
-      </div>
-      <button class="md:hidden text-primary" id="menuToggle" type="button" aria-label="メニューを開く">
-        <span class="material-symbols-outlined">menu</span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Mobile Menu Overlay -->
-  <div class="fixed inset-0 bg-surface z-[60] flex flex-col items-center justify-center gap-8 translate-x-full transition-transform duration-500 md:hidden" id="mobileMenu">
-    <button class="absolute top-6 right-6 text-primary" id="closeMenu" type="button" aria-label="メニューを閉じる">
-      <span class="material-symbols-outlined">close</span>
-    </button>
-    <a class="font-headline-lg text-primary" href="about.html">教会案内</a>
-    <a class="font-headline-lg text-primary" href="index.html#services">礼拝・集会</a>
-    <a class="font-headline-lg text-primary" href="faq.html">初めての方へ</a>
-    <a class="font-headline-lg text-primary" href="index.html#services">音楽礼拝</a>
-    <a class="font-headline-lg text-primary" href="wedding.html">結婚式</a>
-    <a class="bg-primary text-on-primary px-10 py-3 mt-4" href="contact.html">お問い合わせ</a>
-  </div>
-
-  <main>
-    <!-- Hero Section -->
-    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden" id="hero">
-      <div class="absolute inset-0 z-0">
-        <img
-          alt="森の中に佇む歴史ある軽井沢追分教会の外観"
-          class="w-full h-full object-cover grayscale-[0.2]"
-          id="heroImage"
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuB293CBzE9Jp5ve_cRQYdQSp6GVAFbF00DBgS4vzerwXKvjX73VCHCZL_T6F-m275nbcEh0QVq-CbZevxugIZEGsDoTGFrJHDvfyU2IbDIme_xUd3mLLLOq4RQeyvAGjqCtr4RZMcaxtJ2WAiSgEdkvv6vkDrjcuR3tLDfsBBBLHAYZQdMqbozxzqZHKVyYMwfRZsvB8rOwoy28DxOYXLrRZxyli24kJphrnJfzIiweD52-oI3jtWAOxV_smAl1WvByp9hzcM22A3Xh"
-        >
-        <div class="absolute inset-0 bg-primary/20 backdrop-sepia-[0.1]"></div>
-      </div>
-      <div class="hero-content relative z-10 text-center text-white px-gutter max-w-4xl">
-        <span class="font-label-sm text-label-sm uppercase tracking-[0.3em] mb-6 block text-white opacity-90">森の聖堂</span>
-        <h1 class="font-headline-display text-[28px] leading-relaxed sm:text-[36px] md:text-headline-display mb-8 text-white">
-          森の静寂。<br>魂が安らぐ場所。
-        </h1>
-        <p class="font-body-lg text-base sm:text-body-lg mb-12 max-w-xl mx-auto text-white opacity-90">
-          主日礼拝は毎週日曜日 午後2:30から。<br>どなたでもお気軽にお越しください。
-        </p>
-        <div class="hero-divider w-[1px] h-24 mx-auto animate-pulse" aria-hidden="true"></div>
-      </div>
-    </section>
-
-    <!-- News Section -->
-    <section class="py-12 bg-surface-container-low px-safe-margin reveal" aria-labelledby="news-heading">
-      <div class="max-w-[1200px] mx-auto">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-8">
-          <div class="flex items-center gap-6">
-            <h2 class="font-headline-lg text-headline-lg whitespace-nowrap" id="news-heading">教会からのお知らせ</h2>
-            <div class="hidden md:block w-[1px] h-8 bg-outline-variant" aria-hidden="true"></div>
-          </div>
-          <div class="flex-grow space-y-4">
-            <a class="group flex flex-col md:flex-row md:items-center gap-2 md:gap-8 border-b border-outline-variant/30 pb-4 transition-colors hover:border-primary" href="#">
-              <span class="font-label-sm text-primary/60">2024.05.20</span>
-              <span class="font-body-md text-on-surface hover:text-primary transition-colors flex-grow">次週の聖書朗読箇所と讃美歌のご案内</span>
-              <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
-            </a>
-            <a class="group flex flex-col md:flex-row md:items-center gap-2 md:gap-8 border-b border-outline-variant/30 pb-4 transition-colors hover:border-primary" href="#">
-              <span class="font-label-sm text-primary/60">2024.05.12</span>
-              <span class="font-body-md text-on-surface hover:text-primary transition-colors flex-grow">【初夏】森の音楽礼拝のスケジュールを更新しました</span>
-              <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
-            </a>
-          </div>
-          <div class="mt-4 md:mt-0">
-            <a class="inline-flex items-center gap-2 font-label-sm text-label-sm uppercase tracking-widest hover:gap-4 transition-all" href="#">
-              一覧を見る <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bento Grid Services Section -->
-    <section class="py-section-gap bg-surface-container px-safe-margin" aria-labelledby="services-heading">
-      <div class="max-w-[1200px] mx-auto">
-        <div class="text-center mb-16 reveal">
-          <span class="font-label-sm text-label-sm text-primary/60 uppercase tracking-widest block mb-4">教会の歩み</span>
-          <h2 class="font-headline-lg text-headline-lg" id="services-heading">礼拝と集い</h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto">
-
-          <!-- Sunday Service -->
-          <div class="md:col-span-8 group relative overflow-hidden bg-primary text-on-primary p-12 flex flex-col justify-end reveal h-[400px]">
-            <img
-              alt="礼拝堂の窓から差し込む光"
-              class="absolute inset-0 w-full h-full object-cover opacity-40 transition-transform duration-1000 group-hover:scale-110"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu8PZRr_0B8Zw28C5WBxIHtBCt0DbKT-Sd1yycN6d8vzSwQ33ljLpJtyLaCY1inQidXpNKcwd5RnXttCQwEz-8XnIOdFsHGOM814S7LoYzdAh5BwOvC37joo2-VqWroPh-VSOFqJUnizummLE1AY6ozEd6p_xRgGGjSWv5LN-f1nt7irGlRFmkQvyvgFg_bSXW7PXilCYtVxbZ_zxNRxGV03Jq_6HjxW6O_eJoChBbVPQ1eO1QLvbbIcEpNjIB4Fv0PZak1G365JMo"
-            >
-            <div class="relative z-10">
-              <h3 class="font-headline-lg text-headline-lg mb-4">日曜礼拝</h3>
-              <p class="font-body-md mb-6 max-w-md">毎週日曜 14:30。多言語対応のコミュニティで、共に祈りと黙想の時間を。</p>
-              <button class="border border-on-primary px-8 py-3 hover:bg-on-primary hover:text-primary transition-colors uppercase font-label-sm tracking-widest" type="button">予定を見る</button>
-            </div>
-          </div>
-
-          <!-- Music Ministry -->
-          <div class="md:col-span-4 group relative overflow-hidden bg-primary text-on-primary p-10 flex flex-col justify-end reveal h-[400px]">
-            <img
-              alt="音楽礼拝"
-              class="absolute inset-0 w-full h-full object-cover opacity-40 transition-transform duration-1000 group-hover:scale-110"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuALjW-Ra-BZIg6_3stLBK9vM3aVNNldInBa_xLCEd5pyjoGQZ_rFgZFe3GjZJFmQqkXmHJEMp8sOeyI40SP7XeFWRuvoXJ27ktxWA7AvT44qWgYOwVboR4bkGwdJdiNoiNGTyn3F3oNFsxcwE2se-31LaMeKDskSw-RNb0XIDPAx0uNWMVA9sMcB4BHvvXCRl1NGshf-2iz49Y5ylvsmAudvltgdZivPnU6hqp55HFvThzyPf48C6Ist52r__QRwDbXmQtl-ZPYcTPV"
-            >
-            <div class="relative z-10">
-              <span class="material-symbols-outlined text-4xl mb-4 text-on-primary">piano</span>
-              <h3 class="font-headline-lg text-headline-lg mb-4">音楽礼拝</h3>
-              <p class="font-body-md mb-6">歴史あるオルガンの音色が、森の響きと共に時を超えた旋律を奏でます。</p>
-              <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group" href="#">
-                詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Weddings -->
-          <div class="md:col-span-4 group relative overflow-hidden bg-primary text-on-primary p-10 flex flex-col justify-end reveal h-[400px]">
-            <img
-              alt="結婚式"
-              class="absolute inset-0 w-full h-full object-cover opacity-40 transition-transform duration-1000 group-hover:scale-110"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuALChf92Uj7jJC2A7uOQnS3pR8_vsaBjcCQuXsASaRSU0BgIxESUpalo2UkK34EU3SW4iYknxY2fvRhal0MhGj4qfPzCWq_MYwVTD38B6iyRRv9DmwQI3fDh0-Lzqxf6p0BXz1zfL5rxzMtMsIrYAlLygBAAJW5A0PfHNO0Ju8ClNMA3M59KCDFTvVADA1InhZHKTVvE3LLavEzwmY3yd5qwAKJTQpkbnJC1zJBbG8dwF1e40ieemX8mwlH-ITjWQqSeOgpLUSpZnQF"
-            >
-            <div class="relative z-10">
-              <h3 class="font-headline-lg text-headline-lg mb-4">結婚式</h3>
-              <p class="font-body-md mb-6">森の静寂に見守られ、厳かな雰囲気の中で歩み始めるお二人の門出。</p>
-              <a class="font-label-sm text-label-sm uppercase tracking-widest underline underline-offset-8" href="wedding.html#inquiry">お問い合わせ</a>
-            </div>
-          </div>
-
-          <!-- For Visitors -->
-          <div class="md:col-span-8 bg-surface-container-high p-12 flex flex-col md:flex-row gap-8 items-center reveal h-[400px]" id="first-time">
-            <div class="md:w-1/2">
-              <h3 class="font-headline-lg text-headline-lg mb-4">初めての方へ</h3>
-              <p class="font-body-md text-on-surface-variant mb-6">教会が初めての方も、安心してお過ごしいただけるようご案内いたします。</p>
-              <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group text-primary" href="faq.html">
-                よくある質問を見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
-              </a>
-            </div>
-            <div class="md:w-1/2 h-full overflow-hidden">
-              <img
-                alt="温かみのある木の玄関"
-                class="w-full h-full object-cover"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNTYLc2Cdy8oPFtt6owPWhMcpZCtK8X3JEV3UUIBOwCq8cVDz2-HFfBp9Y2Ib2BVeZzlR47D9A3FaYfr22LULU5KCmHhDw6jxBg_2KuOUMR6Nlhri597QobzRg64ytW2jeMRcqGby-54Kxg7K7KdoHJqvR3lyMMnoTPNMAlQETGUfYfgXNcEKzhs9tM0tCgvrGc4od_hpb-WIQYi9zLYn7ZUBNiAd4fFluclEYO-8qWZCAhhfDOui7OfUZ8IEVTx-nOxX80_0qx5LL"
-              >
-            </div>
-          </div>
-
-          <!-- Funerals -->
-          <div class="md:col-span-6 group relative overflow-hidden bg-tertiary text-on-tertiary p-12 flex flex-col justify-end reveal h-[400px]">
-            <img
-              alt="葬儀の様子"
-              class="absolute inset-0 w-full h-full object-cover opacity-50 transition-transform duration-1000 group-hover:scale-110"
-              src="https://lh3.googleusercontent.com/aida/ADBb0ujoJ10J9vzqEM61q0-_Qm0VBODD6C7pwUHlPFC04g5DIv8b73RH7i5jWAKpyGDyVUvcDoQcibNbxPmlAlBT9DpBKUepv1dZvBtBXJTYURkq4-8fN9NsW3-pI3pET-oQpeZfJ04uGmia82AuxxeGNPPGj87paCQWLx4pXMzskoPCrWbweRtjqXlWd0IKsWQOBHfXQ5UNzqy6Ws-DGRkyAaGvRcFHkcGYFFnkONTUV5xHZBTPrGm6dl6tSDU"
-            >
-            <div class="relative z-10">
-              <h3 class="font-headline-lg text-headline-lg mb-4">葬儀</h3>
-              <p class="font-body-md mb-6 max-w-md">大切な方との最後のお別れを、森の静寂の中で厳かに、そして心温まる形でお手伝いいたします。</p>
-              <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group" href="#">
-                詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Children's Church -->
-          <div class="md:col-span-6 group relative overflow-hidden bg-surface-container-highest p-12 flex flex-col md:flex-row gap-8 items-center reveal h-[400px]">
-            <div class="md:w-1/2 relative z-10">
-              <h3 class="font-headline-lg text-headline-lg mb-4">子どもの教会</h3>
-              <p class="font-body-md text-on-surface-variant">光あふれる温かな空間で、子どもたちが自由にのびのびと過ごせる場所を提供しています。</p>
-            </div>
-            <div class="md:w-1/2 h-full overflow-hidden relative z-10">
-              <img
-                alt="子どもの教会の様子"
-                class="w-full h-full object-cover"
-                src="https://lh3.googleusercontent.com/aida/ADBb0uga4QRyvKLLzicQ936pmHvIdfWuiUfMEM2nVWqwurlVVbR4AMj81Nb2miphfnPLIWd-wwwUftjdb8dqlxWB-KQ90y0G9OwBjKJgTiK4wJapiYAEtKtOHejUjhR8JZ_qd9038I32DSY3SL7dy8STB0zOCsuYRHQaMH6sSWSfxt_upRIPFAs-jND5PsUiN15rdtgB_eD-OL2cdOO3r-C_ZW497qC_sJpZYq3R8yVKKhlrn51sbpQR5RB8nret"
-              >
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- About the Church Section -->
-    <section class="py-section-gap bg-surface px-safe-margin" aria-labelledby="about-heading">
-      <div class="max-w-[1200px] mx-auto">
-        <div class="text-center mb-16 reveal">
-          <span class="font-label-sm text-label-sm text-primary/60 uppercase tracking-widest block mb-4">追分の森で</span>
-          <h2 class="font-headline-lg text-headline-lg" id="about-heading">教会の案内</h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-
-          <article class="reveal">
-            <div class="aspect-[3/2] overflow-hidden mb-6">
-              <img
-                alt="牧師のご挨拶"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxNIqsXCzbvGVGAJFQN_Sa2JdVOOymsr4zAp98Pi7PylEAI-8J8v4lS_4lLT3b0_hC_y8wv7jz545wMX9rfPeJrjWNQ5GX5c5oZcAv5StrOK3lAVgOtRRJU8FgPVAHQsYz-yyr0mmlSFKQRv2sQrS1H6Omzbog7jDCS1QYRs0AIyifTQWsPLdWMsNHe-AUiUzLqiInfD-Ls6tVAi8NuERwU7OJSgT9wVkelkf4Q3Ke3rIUv0OGF79O27smRKj6Ia_J_rl0RcnypYSV"
-              >
-            </div>
-            <h3 class="font-headline-lg text-headline-lg-mobile mb-4">牧師のご挨拶</h3>
-            <p class="font-body-md text-on-surface-variant mb-6">追分教会の歩みと、皆様へのメッセージをお伝えします。</p>
-            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="about.html">
-              詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
-            </a>
-          </article>
-
-          <article class="reveal">
-            <div class="aspect-[3/2] overflow-hidden mb-6">
-              <img
-                alt="季刊誌「風がなる時」"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlI8HmRufS9llrI3cNVfsBOyoPEGOsmeZ2vgh_qEtVCXYULYWSKLgh5b7XQ-rC4SBrcCluplXpNZLwmfoHEMVwRRvQoH46L2q4T5YiRwyP4fiB5wY_0_zCZ6Flq1HzVtXYLyyRu-hgRX9utt01IpPY0F3O-cWLaGv8l3veo7NFK79Gaw3TlNh_pmzt0zAb__xt9hMGqdlxqNPCZJaYFQXYtx9vxT4XoHYC3-mD-VJk45LrT2G-dOphZIpTtJ_uKaRZhY5q3qEL2mbW"
-              >
-            </div>
-            <h3 class="font-headline-lg text-headline-lg-mobile mb-4">季刊誌「風がなる時」</h3>
-            <p class="font-body-md text-on-surface-variant mb-6">教会の息吹を伝える季刊誌。これまでのバックナンバーもご覧いただけます。</p>
-            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="#">
-              バックナンバーを読む <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
-            </a>
-          </article>
-
-          <article class="reveal">
-            <div class="aspect-[3/2] overflow-hidden mb-6">
-              <img
-                alt="追分教会のパイプオルガン"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuALdkWgbeO4QsKgjErQvoEmCo_Iwl11flthh6wQy9PPUz8h6AgyZEJgTQCImpRCe9QhHLvf7hg7JQFH3wiQ2p7mrbpBNNWTo-EDg0ZIkbzQEE3w4wfZEtChmwo_y1V-dGInVGxwyLyhjmzqzignLh-Q-W20bR2EI_OkBApdoxfKeiRz8WR0b1jyx6qFp4GXxq2L2wyL2CXQ2WTuFI7uanxGKtpaPrufvl0rkuEWJAhggyeYl39HebM7qHJaGXtGM5LJGJlWj0UovhZV"
-              >
-            </div>
-            <h3 class="font-headline-lg text-headline-lg-mobile mb-4">追分教会のパイプオルガン</h3>
-            <p class="font-body-md text-on-surface-variant mb-6">1993年に設置された、森の響きを奏でる美しいオルガンのご紹介です。</p>
-            <a class="font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-2 group hover:text-primary transition-colors" href="#">
-              詳しく見る <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">east</span>
-            </a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Access Section -->
-    <section class="py-section-gap px-safe-margin bg-surface-container-low text-on-surface" aria-labelledby="access-heading">
-      <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-        <div class="reveal">
-          <h2 class="font-headline-lg text-headline-lg mb-8 text-primary" id="access-heading">アクセス</h2>
-          <address class="space-y-6 opacity-90 font-body-md not-italic">
-            <div class="flex items-start gap-4">
-              <span class="material-symbols-outlined text-primary">location_on</span>
-              <p>〒389-0115 長野県北佐久郡軽井沢町追分51-37</p>
-            </div>
-            <div class="flex items-start gap-4">
-              <span class="material-symbols-outlined text-primary">call</span>
-              <p>+81 (0) 267-45-1234</p>
-            </div>
-            <div class="flex items-start gap-4">
-              <span class="material-symbols-outlined text-primary">print</span>
-              <p>+81 (0) 267-45-5678</p>
-            </div>
-          </address>
-          <a class="mt-12 inline-block bg-primary text-on-primary px-10 py-4 font-label-sm tracking-widest hover:opacity-90 transition-opacity uppercase" href="contact.html">
-            お問い合わせ
-          </a>
-        </div>
-        <div class="h-[450px] relative reveal">
-          <img
-            alt="軽井沢周辺の地図"
-            class="w-full h-full object-cover grayscale opacity-80"
-            data-location="Karuizawa"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV3Q2TtxUAqnykdDjadJIPvyXbG3GTAjnC68geXIlnCZiDLuRa18iS8ZPwOE9js-9CblVnd1SOmPEGCDJvMi6R_troNuvthWvNbI9y6enc_RoKqNZcD4lyNxxgBdfTP8XtWGZ4UbjuPbIO1vLJEeMgGiZnTsTOWeA0w305AqaQM7PwqOLQ22ogNF27QRVMRnjubGDQDTKjItTQuysaLcgLbiKumnSQzBChSVOUeMKUMQKvdvCziEegAXbb6pPzQkaBKpfYbOUCVINp"
-          >
-          <div class="absolute inset-0 border border-primary/20 m-6" aria-hidden="true"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-primary py-section-gap px-safe-margin border-t border-on-primary/10">
-    <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-start gap-element-gap">
-      <div class="flex flex-col gap-6">
-        <h3 class="font-headline-lg text-on-primary tracking-widest uppercase">Karuizawa Oiwake Church</h3>
-        <p class="font-body-md text-surface-variant/60 max-w-sm">日本キリスト教団 軽井沢追分教会。静かな追分の森に佇む祈りの場です。</p>
-      </div>
-      <div class="grid grid-cols-2 gap-x-24 gap-y-8">
-        <div class="flex flex-col gap-4">
-          <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Navigation</span>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="about.html">教会案内</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="faq.html">初めての方へ</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="wedding.html">結婚式</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="index.html#access">アクセスマップ</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">プライバシーポリシー</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="contact.html">お問い合わせ</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="index.html#services">礼拝時間</a>
-        </div>
-        <div class="flex flex-col gap-4">
-          <span class="font-label-sm text-on-primary opacity-40 uppercase tracking-widest">Follow Us</span>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">Instagram</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">Facebook</a>
-          <a class="text-surface-variant/80 hover:text-primary-fixed-dim transition-colors" href="#">メルマガ配信</a>
-        </div>
-      </div>
-    </div>
-    <div class="max-w-[1200px] mx-auto mt-24 pt-12 border-t border-on-primary/10 text-center">
-      <p class="font-body-md text-surface-variant/40">© Karuizawa Oiwake Church. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script>
-    const observerOptions = { threshold: 0.1 };
+<body class="bg-background text-on-surface">
+<!-- Navigation -->
+<header id="site-header" class="site-header header--solid fixed top-0 left-0 w-full z-50">
+<nav class="flex flex-col gap-5 md:gap-6 w-full px-margin-safe py-6 max-w-[1440px] mx-auto">
+<div class="flex justify-between items-start gap-6 md:gap-10 w-full">
+<a class="header-brand-link inline-flex flex-col w-full max-w-full min-w-0 hover:opacity-90 transition-opacity" href="index.html">
+<div class="header-brand-row">
+<img
+  alt=""
+  class="header-brand-logo object-contain"
+  height="48"
+  src="images/logo.png"
+  width="48"
+/>
+<span class="header-brand-ja-line">
+<span class="header-brand-ja header-brand-ja--org font-headline-sm font-medium">日本基督教団</span><span class="header-brand-ja header-brand-ja--church font-headline-sm font-medium">軽井沢追分教会</span>
+</span>
+</div>
+<span class="header-brand-en font-body-md w-full">The United Church of Christ in Japan<br>Karuizawa Oiwake Church</span>
+</a>
+<div class="hidden md:flex flex-col items-end shrink-0 pt-5">
+<a class="header-contact-btn group inline-flex items-center gap-3 font-label-md text-label-md uppercase tracking-[0.15em] border px-6 py-3 transition-all duration-300" href="contact.html">
+<span>Contact</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="flex md:hidden items-center gap-4 shrink-0 pt-1">
+<a class="header-mobile-link font-label-md text-label-md uppercase tracking-widest border-b pb-0.5 hover:opacity-70 transition-opacity" href="contact.html">Contact</a>
+<button type="button" id="mobile-nav-toggle" class="mobile-nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
+<span class="header-icon material-symbols-outlined mobile-nav-toggle-icon" aria-hidden="true">menu</span>
+</button>
+</div>
+</div>
+<ul class="hidden md:flex flex-wrap justify-end gap-x-8 lg:gap-x-10 gap-y-4 items-start w-full list-none m-0 p-0">
+<li class="site-nav-item relative">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="about.html">
+<span class="site-nav-ja">教会案内</span>
+<span class="site-nav-en">About</span>
+</a>
+<ul class="nav-dropdown absolute top-full mt-4 bg-background border border-outline-variant/40 shadow-sm list-none m-0 p-0 z-50">
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="history.html">追分教会のあゆみ</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="#">教会誌アーカイブ</a></li>
+</ul>
+</li>
+<li><a class="nav-dropdown-mid" href="pastor.html">牧師紹介</a></li>
+<li><a class="nav-dropdown-mid" href="gallery.html">フォトギャラリー</a></li>
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="organ-info.html">パイプオルガン</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="organ-info.html">パイプオルガンの説明と図</a></li>
+<li><a class="nav-dropdown-sub-link" href="#">オルガン体験会</a></li>
+<li><a class="nav-dropdown-sub-link" href="#">オルガン教室</a></li>
+<li><a class="nav-dropdown-sub-link" href="#">オルガンコラム</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="site-nav-item relative">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="worship.html">
+<span class="site-nav-ja">礼拝・集会</span>
+<span class="site-nav-en">Worship</span>
+</a>
+<ul class="nav-dropdown absolute top-full mt-4 bg-background border border-outline-variant/40 shadow-sm list-none m-0 p-0 z-50">
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="service-sunday.html">主日礼拝</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="service-sunday.html#regular-worship">通常礼拝</a></li>
+<li><a class="nav-dropdown-sub-link" href="service-sunday.html#special-praise">特別讃美礼拝</a></li>
+</ul>
+</li>
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="welcome.html">初めての方へ</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="welcome.html#welcome-faq">Q&amp;A</a></li>
+</ul>
+</li>
+<li><a class="nav-dropdown-mid" href="bible-study.html">聖書を学ぶ会</a></li>
+<li><a class="nav-dropdown-mid" href="wedding.html">結婚式</a></li>
+</ul>
+</li>
+<li class="site-nav-item relative">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="news.html">
+<span class="site-nav-ja">お知らせ</span>
+<span class="site-nav-en">News</span>
+</a>
+</li>
+<li class="site-nav-item relative">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="community.html">
+<span class="site-nav-ja">地域とのつながり</span>
+<span class="site-nav-en">Community</span>
+</a>
+</li>
+<li class="site-nav-item relative">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="index.html#access-section">
+<span class="site-nav-ja">アクセス</span>
+<span class="site-nav-en">Access</span>
+</a>
+</li>
+</ul>
+<div id="mobile-nav" class="mobile-nav-panel md:hidden" hidden>
+<ul class="mobile-nav-list">
+<li class="mobile-nav-item">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="about.html">
+<span class="site-nav-ja">教会案内</span>
+<span class="site-nav-en">About</span>
+</a>
+<ul class="mobile-nav-dropdown list-none m-0 p-0">
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="history.html">追分教会のあゆみ</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="#">教会誌アーカイブ</a></li>
+</ul>
+</li>
+<li><a class="nav-dropdown-mid" href="pastor.html">牧師紹介</a></li>
+<li><a class="nav-dropdown-mid" href="gallery.html">フォトギャラリー</a></li>
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="organ-info.html">パイプオルガン</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="organ-info.html">パイプオルガンの説明と図</a></li>
+<li><a class="nav-dropdown-sub-link" href="#">オルガン体験会</a></li>
+<li><a class="nav-dropdown-sub-link" href="#">オルガン教室</a></li>
+<li><a class="nav-dropdown-sub-link" href="#">オルガンコラム</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="mobile-nav-item">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="worship.html">
+<span class="site-nav-ja">礼拝・集会</span>
+<span class="site-nav-en">Worship</span>
+</a>
+<ul class="mobile-nav-dropdown list-none m-0 p-0">
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="service-sunday.html">主日礼拝</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="service-sunday.html#regular-worship">通常礼拝</a></li>
+<li><a class="nav-dropdown-sub-link" href="service-sunday.html#special-praise">特別讃美礼拝</a></li>
+</ul>
+</li>
+<li class="nav-dropdown-has-sub">
+<a class="nav-dropdown-mid" href="welcome.html">初めての方へ</a>
+<ul class="nav-dropdown-sub">
+<li><a class="nav-dropdown-sub-link" href="welcome.html#welcome-faq">Q&amp;A</a></li>
+</ul>
+</li>
+<li><a class="nav-dropdown-mid" href="bible-study.html">聖書を学ぶ会</a></li>
+<li><a class="nav-dropdown-mid" href="wedding.html">結婚式</a></li>
+</ul>
+</li>
+<li class="mobile-nav-item">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="news.html">
+<span class="site-nav-ja">お知らせ</span>
+<span class="site-nav-en">News</span>
+</a>
+</li>
+<li class="mobile-nav-item">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="community.html">
+<span class="site-nav-ja">地域とのつながり</span>
+<span class="site-nav-en">Community</span>
+</a>
+</li>
+<li class="mobile-nav-item">
+<a class="site-nav-link hover:opacity-80 transition-opacity" href="index.html#access-section">
+<span class="site-nav-ja">アクセス</span>
+<span class="site-nav-en">Access</span>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section id="hero-section" data-header-zone="light" class="w-full bg-white">
+<div class="max-w-[1440px] mx-auto px-margin-safe">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+<div class="md:col-span-12 stagger-in" id="hero-headline">
+<h1 class="hero-title font-display-lg text-primary" style="margin-bottom: 1rem;">
+            主日礼拝は毎週日曜日午後2:30から行っています。<br/>
+            信者に限らずどなたでもご参加いただけます。<br/>
+            どうぞお気軽にお立ち寄りください。
+</h1>
+     
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Sunday services are held every Sunday at 2:30 PM. All are welcome to join us, regardless of faith. Please feel free to visit.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Full Width Forest Image -->
+<section id="top-image-section" data-header-zone="image" class="w-full relative overflow-hidden">
+<div id="top-image-layer">
+<img alt="軽井沢追分教会と森" class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-1000 ease-in-out" src="images/oiwake_top.png"/>
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+</div>
+<div class="absolute top-12 right-margin-safe top-image-quote text-surface text-right z-10 max-w-sm stagger-in" style="transition-delay: 200ms;">
+<p class="font-label-md text-label-md uppercase tracking-widest mb-4">Established 1993</p>
+<p class="font-body-md text-body-md italic leading-relaxed">
+            "琴を奏でて主に感謝をささげ<br>
+            十弦の琴を奏でてほめ歌をうたえ。<br>
+            3新しい歌を主に向かってうたい<br>
+            美しい調べと共に喜びの叫びをあげよ。"
+          </p>
+<p class="font-body-md text-body-md italic leading-relaxed mt-4">
+            Praise the Lord with the harp;<br>
+            make music to him on the ten-stringed lyre.<br>
+            Sing to him a new song;<br>
+            play skillfully, and shout for joy.
+          </p>
+</div>
+<div class="absolute bottom-12 right-margin-safe text-surface text-right z-10">
+<p class="font-headline-sm text-headline-sm">礼拝堂</p>
+<p class="font-label-md text-label-md tracking-tighter opacity-80">Worship Hall</p>
+</div>
+</section>
+<!-- News Section -->
+<section id="news-section" class="py-section-gap px-margin-safe">
+<div class="max-w-[1440px] mx-auto">
+<div>
+<p class="news-section-label">News</p>
+<h2 class="news-section-title">お知らせ</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 news-grid">
+<article class="news-card stagger-in">
+<a class="news-card-link" href="#">
+<div class="news-card-thumb">
+<img alt="" src="images/oiwake_top.png" style="object-position: 40% center;"/>
+<div class="news-card-date">
+<span class="news-card-date-bar" aria-hidden="true"></span>
+<span class="news-card-date-text">
+<span class="news-card-date-year">2026.</span>
+<span class="news-card-date-md">3/15</span>
+</span>
+</div>
+</div>
+<div class="news-card-content">
+<div class="news-card-tags">
+<span class="news-card-tag">礼拝</span>
+<span class="news-card-tag">お知らせ</span>
+</div>
+<p class="news-card-title">主日礼拝のご案内（午後2:30）</p>
+</div>
+<span class="news-card-more" aria-hidden="true">
+<span class="material-symbols-outlined">chevron_right</span>
+more
+</span>
+</a>
+</article>
+<article class="news-card stagger-in" style="transition-delay: 80ms;">
+<a class="news-card-link" href="#">
+<div class="news-card-thumb">
+<img alt="" src="images/oiwake_top.png" style="object-position: 65% 40%;"/>
+<div class="news-card-date">
+<span class="news-card-date-bar" aria-hidden="true"></span>
+<span class="news-card-date-text">
+<span class="news-card-date-year">2026.</span>
+<span class="news-card-date-md">2/28</span>
+</span>
+</div>
+</div>
+<div class="news-card-content">
+<div class="news-card-tags">
+<span class="news-card-tag">特別礼拝</span>
+</div>
+<p class="news-card-title">特別讃美礼拝を開催します</p>
+</div>
+<span class="news-card-more" aria-hidden="true">
+<span class="material-symbols-outlined">chevron_right</span>
+more
+</span>
+</a>
+</article>
+<article class="news-card stagger-in" style="transition-delay: 160ms;">
+<a class="news-card-link" href="#">
+<div class="news-card-thumb">
+<img alt="" src="images/oiwake_top.png" style="object-position: center 60%;"/>
+<div class="news-card-date">
+<span class="news-card-date-bar" aria-hidden="true"></span>
+<span class="news-card-date-text">
+<span class="news-card-date-year">2026.</span>
+<span class="news-card-date-md">2/10</span>
+</span>
+</div>
+</div>
+<div class="news-card-content">
+<div class="news-card-tags">
+<span class="news-card-tag">イベント</span>
+<span class="news-card-tag">パイプオルガン</span>
+</div>
+<p class="news-card-title">オルガン体験会のお申し込み受付中</p>
+</div>
+<span class="news-card-more" aria-hidden="true">
+<span class="material-symbols-outlined">chevron_right</span>
+more
+</span>
+</a>
+</article>
+<article class="news-card stagger-in" style="transition-delay: 240ms;">
+<a class="news-card-link" href="#">
+<div class="news-card-thumb">
+<img alt="" src="images/oiwake_top.png" style="object-position: 30% 70%;"/>
+<div class="news-card-date">
+<span class="news-card-date-bar" aria-hidden="true"></span>
+<span class="news-card-date-text">
+<span class="news-card-date-year">2026.</span>
+<span class="news-card-date-md">1/20</span>
+</span>
+</div>
+</div>
+<div class="news-card-content">
+<div class="news-card-tags">
+<span class="news-card-tag">出版物</span>
+</div>
+<p class="news-card-title">季刊誌「風がなる時」最新号を発行しました</p>
+</div>
+<span class="news-card-more" aria-hidden="true">
+<span class="material-symbols-outlined">chevron_right</span>
+more
+</span>
+</a>
+</article>
+<article class="news-card stagger-in" style="transition-delay: 320ms;">
+<a class="news-card-link" href="#">
+<div class="news-card-thumb">
+<img alt="" src="images/oiwake_top.png" style="object-position: 55% 30%;"/>
+<div class="news-card-date">
+<span class="news-card-date-bar" aria-hidden="true"></span>
+<span class="news-card-date-text">
+<span class="news-card-date-year">2025.</span>
+<span class="news-card-date-md">12/5</span>
+</span>
+</div>
+</div>
+<div class="news-card-content">
+<div class="news-card-tags">
+<span class="news-card-tag">結婚式</span>
+</div>
+<p class="news-card-title">結婚式のご相談・見学を承っております</p>
+</div>
+<span class="news-card-more" aria-hidden="true">
+<span class="material-symbols-outlined">chevron_right</span>
+more
+</span>
+</a>
+</article>
+<article class="news-card stagger-in" style="transition-delay: 400ms;">
+<a class="news-card-link" href="#">
+<div class="news-card-thumb">
+<img alt="" src="images/oiwake_top.png" style="object-position: 75% center;"/>
+<div class="news-card-date">
+<span class="news-card-date-bar" aria-hidden="true"></span>
+<span class="news-card-date-text">
+<span class="news-card-date-year">2025.</span>
+<span class="news-card-date-md">11/18</span>
+</span>
+</div>
+</div>
+<div class="news-card-content">
+<div class="news-card-tags">
+<span class="news-card-tag">集会</span>
+</div>
+<p class="news-card-title">聖書を読む会の日程を更新しました</p>
+</div>
+<span class="news-card-more" aria-hidden="true">
+<span class="material-symbols-outlined">chevron_right</span>
+more
+</span>
+</a>
+</article>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section id="services-section" class="py-section-gap bg-surface-container-low px-margin-safe">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-16">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-4">Our Services</p>
+<h2 class="font-headline-lg text-headline-lg text-primary">集会案内</h2>
+</div>
+<div id="services-cards" class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-6 items-stretch">
+<div class="service-card-wrap group stagger-in" data-service-card-half>
+<div class="service-card bg-surface border border-outline-variant p-8 flex flex-col transition-colors group-hover:bg-primary-container group-hover:border-primary-container">
+<div class="service-card-header">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-surface">聖日礼拝</h3>
+<p class="font-label-md text-label-md text-secondary group-hover:text-on-primary-container mt-1">Worship &amp; Meetings</p>
+</div>
+<p class="service-card-body font-body-md text-body-md text-on-surface-variant group-hover:text-surface-container">
+                毎週日曜日午後2:30から行っています。
+              </p>
+</div>
+</div>
+<div class="service-card-wrap group stagger-in" data-service-card-half style="transition-delay: 200ms;">
+<div class="service-card bg-surface border border-outline-variant p-8 flex flex-col transition-colors group-hover:bg-primary-container group-hover:border-primary-container">
+<div class="service-card-header">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-surface">聖書を学ぶ会</h3>
+<p class="font-label-md text-label-md text-secondary group-hover:text-on-primary-container mt-1">Bible Study</p>
+</div>
+<p class="service-card-body font-body-md text-body-md text-on-surface-variant group-hover:text-surface-container">
+                毎週金曜日午後1:30から行っています。
+              </p>
+</div>
+</div>
+<div id="service-card-first-wrap" class="service-card-wrap md:row-span-2 group stagger-in" style="transition-delay: 400ms;">
+<div class="service-card bg-surface border border-outline-variant p-8 flex flex-col transition-colors group-hover:bg-primary-container group-hover:border-primary-container">
+<div class="service-card-header">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-surface">初めての方へ</h3>
+<p class="font-label-md text-label-md text-secondary group-hover:text-on-primary-container mt-1">For First-Time Visitors</p>
+</div>
+<p class="service-card-body font-body-md text-body-md text-on-surface-variant group-hover:text-surface-container">
+                教会に行くのが初めての方、家の宗教が違う方、どなたでも歓迎いたします。<br/>
+                すべての人に開かれているのが教会です。<br/>
+                「パイプオルガンの音に癒されたい」「教会の中を見てみたい」「聖書に興味がある」など、どんな理由でも歓迎いたします。<br>どうぞ気軽にお越しください。
+              </p>
+</div>
+</div>
+<div class="service-card-wrap group stagger-in" data-service-card-half style="transition-delay: 100ms;">
+<div class="service-card bg-surface border border-outline-variant p-8 flex flex-col transition-colors group-hover:bg-primary-container group-hover:border-primary-container">
+<div class="service-card-header">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-surface">特別讃美礼拝</h3>
+<p class="font-label-md text-label-md text-secondary group-hover:text-on-primary-container mt-1">Special Praise Worship</p>
+</div>
+<p class="service-card-body font-body-md text-body-md text-on-surface-variant group-hover:text-surface-container">
+<a class="inline-flex items-center gap-1 hover:opacity-70 transition-opacity group-hover:text-surface-container" href="docs/20260419_4.pdf" rel="noopener noreferrer" target="_blank">特別讃美礼拝のご案内はこちらから →</a>
+              </p>
+</div>
+</div>
+<div id="service-card-wedding-wrap" class="service-card-wrap group stagger-in" data-service-card-half style="transition-delay: 300ms;">
+<div class="service-card bg-surface border border-outline-variant p-8 flex flex-col transition-colors group-hover:bg-primary-container group-hover:border-primary-container">
+<div class="service-card-header">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-surface">結婚式</h3>
+<p class="font-label-md text-label-md text-secondary group-hover:text-on-primary-container mt-1">Weddings</p>
+</div>
+<p class="service-card-body font-body-md text-body-md text-on-surface-variant group-hover:text-surface-container">
+                当教会で結婚式を挙げられる方には、信者かどうかを問わず、キリスト教講座の受講と礼拝への出席をお願いしています。
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location / Map Section -->
+<section id="access-section" class="py-section-gap px-margin-safe">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-16">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-4">Access</p>
+<h2 class="font-headline-lg text-headline-lg text-primary">アクセス</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+<div class="md:col-span-4 space-y-10 stagger-in">
+<div>
+<p class="font-headline-sm text-headline-sm text-primary">住所</p>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mt-1 mb-3">Address</p>
+<p class="font-body-md text-body-md text-on-surface-variant">〒389-0115 長野県北佐久郡軽井沢町追分51-37</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">TEL: 0267-46-3312</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Mail: <a class="hover:opacity-70 transition-opacity underline-offset-2 hover:underline" href="mailto:info@oiwake-church.com">info@oiwake-church.com</a></p>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary">駐車場</p>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mt-1 mb-3">Parking</p>
+<img alt="軽井沢追分教会の駐車場" class="w-full h-auto object-cover" src="images/parking.jpg"/>
+</div>
+</div>
+<div class="md:col-span-8 stagger-in" style="transition-delay: 200ms;">
+<div class="aspect-video bg-surface-container-highest overflow-hidden relative">
+<iframe
+  allowfullscreen=""
+  class="absolute inset-0 w-full h-full border-0"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3214.2108691639655!2d138.5304268!3d36.331438899999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601dcdc51716f0df%3A0x5adef885fe2860b5!2z6Lu95LqV5rKi6L-95YiG5pWZ5Lya!5e0!3m2!1sja!2sjp!4v1781130118535!5m2!1sja!2sjp"
+  title="日本基督教団 軽井沢追分教会の地図"
+></iframe>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer id="site-footer" class="site-footer bg-surface-container border-t border-outline-variant">
+<div class="footer-inner px-margin-safe">
+<div class="footer-layout">
+<div class="footer-brand-column">
+<a class="header-brand-link" href="index.html">
+<div class="header-brand-row">
+<img
+  alt=""
+  class="header-brand-logo object-contain"
+  height="48"
+  src="images/logo.png"
+  width="48"
+/>
+<span class="header-brand-ja-line">
+<span class="header-brand-ja header-brand-ja--org font-headline-sm font-medium text-primary">日本基督教団</span><span class="header-brand-ja header-brand-ja--church font-headline-sm font-medium text-primary">軽井沢追分教会</span>
+</span>
+</div>
+<span class="header-brand-en font-body-md text-on-surface-variant">The United Church of Christ in Japan<br>Karuizawa Oiwake Church</span>
+</a>
+<div class="footer-detail-block">
+<p>牧師：稲垣 壬午</p>
+<p>〒389-0115 長野県北佐久郡軽井沢町追分51-37</p>
+<p>TEL: 0267-46-3312<br>Mail: info@oiwake-church.com</p>
+<p>郵便振替：00100-0-123456</p>
+</div>
+<div class="footer-contact-button-wrap">
+<a class="header-contact-btn footer-action-contact group inline-flex items-center gap-2 font-label-md text-label-md uppercase tracking-[0.12em] border transition-all duration-300" href="contact.html">
+<span>Contact</span>
+<span class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<a class="footer-action-link" href="#">Privacy Policy</a>
+<div class="footer-follow-block flex flex-col items-start gap-4">
+<div class="flex items-center gap-6">
+<a class="hover:opacity-70 transition-opacity" href="https://www.instagram.com/oiwakechurch/" rel="noopener noreferrer" target="_blank" aria-label="Instagram">
+<img alt="Instagram" class="footer-social-icon w-10 h-10 shrink-0" src="images/instagram.svg"/>
+</a>
+<a class="hover:opacity-70 transition-opacity" href="https://x.com/oiwakechurch" rel="noopener noreferrer" target="_blank" aria-label="X">
+<img alt="X" class="footer-social-icon w-10 h-10 shrink-0" src="images/x.svg"/>
+</a>
+</div>
+</div>
+</div>
+<nav class="footer-sitemap" aria-label="サイトマップ">
+<div class="footer-sitemap-col">
+<p class="sitemap-lg"><a href="about.html">教会案内</a></p>
+<ul class="sitemap-list">
+<li class="sitemap-group">
+<a class="sitemap-md" href="history.html">追分教会のあゆみ</a>
+<ul class="sitemap-sublist">
+<li><a class="sitemap-sm" href="#">教会誌アーカイブ</a></li>
+</ul>
+</li>
+<li><a class="sitemap-md" href="pastor.html">牧師紹介</a></li>
+<li><a class="sitemap-md" href="gallery.html">フォトギャラリー</a></li>
+<li class="sitemap-group">
+<a class="sitemap-md" href="organ-info.html">パイプオルガン</a>
+<ul class="sitemap-sublist">
+<li><a class="sitemap-sm" href="organ-info.html">パイプオルガンについて</a></li>
+<li><a class="sitemap-sm" href="#">オルガン体験会</a></li>
+<li><a class="sitemap-sm" href="#">オルガン教室</a></li>
+<li><a class="sitemap-sm" href="#">オルガンコラム</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="footer-sitemap-col">
+<p class="sitemap-lg"><a href="worship.html">礼拝・集会</a></p>
+<ul class="sitemap-list">
+<li class="sitemap-group">
+<a class="sitemap-md" href="service-sunday.html">主日礼拝</a>
+<ul class="sitemap-sublist">
+<li><a class="sitemap-sm" href="service-sunday.html#regular-worship">通常礼拝</a></li>
+<li><a class="sitemap-sm" href="service-sunday.html#special-praise">特別讃美礼拝</a></li>
+</ul>
+</li>
+<li><a class="sitemap-md" href="bible-study.html">聖書を学ぶ会</a></li>
+<li><a class="sitemap-md" href="wedding.html">結婚式</a></li>
+<li class="sitemap-group">
+<a class="sitemap-md" href="welcome.html">初めての方へ</a>
+<ul class="sitemap-sublist">
+<li><a class="sitemap-sm" href="welcome.html#welcome-faq">Q&amp;A</a></li>
+</ul>
+</li>
+</ul>
+<p class="sitemap-lg sitemap-lg--spaced"><a href="community.html">地域とのつながり</a></p>
+<p class="sitemap-lg sitemap-lg--spaced">INFORMATION</p>
+<ul class="sitemap-list">
+<li><a class="sitemap-md" href="news.html">お知らせ</a></li>
+<li><a class="sitemap-md" href="index.html#access-section">アクセス</a></li>
+</ul>
+</div>
+</nav>
+</div>
+<div class="footer-copyright">
+<p class="text-label-md font-label-md text-on-tertiary-container opacity-60">
+        © Karuizawa Oiwake Church. All Rights Reserved.
+      </p>
+</div>
+</div>
+</footer>
+<script>
+    // Reveal Observer for scroll animations
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
 
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
+      entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("active");
+          entry.target.classList.add('visible');
         }
       });
     }, observerOptions);
 
-    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-    const menuToggle = document.getElementById("menuToggle");
-    const closeMenu = document.getElementById("closeMenu");
-    const mobileMenu = document.getElementById("mobileMenu");
-
-    menuToggle.addEventListener("click", () => {
-      mobileMenu.classList.remove("translate-x-full");
+    document.querySelectorAll('.stagger-in').forEach(el => {
+      observer.observe(el);
     });
 
-    closeMenu.addEventListener("click", () => {
-      mobileMenu.classList.add("translate-x-full");
+    // Header theme: solid on text areas, frosted on images
+    const siteHeader = document.getElementById('site-header');
+    let headerTicking = false;
+
+    function updateSiteHeaderHeight() {
+      if (!siteHeader) return;
+      document.documentElement.style.setProperty('--site-header-height', `${siteHeader.offsetHeight}px`);
+    }
+
+    function updateHeaderTheme() {
+      if (!siteHeader) return;
+
+      updateSiteHeaderHeight();
+
+      const probe = siteHeader.offsetHeight * 0.5;
+      let zone = 'light';
+
+      document.querySelectorAll('[data-header-zone]').forEach((section) => {
+        const rect = section.getBoundingClientRect();
+        if (rect.top <= probe && rect.bottom > probe) {
+          zone = section.dataset.headerZone;
+        }
+      });
+
+      siteHeader.classList.toggle('header--solid', zone === 'light');
+      siteHeader.classList.toggle('header--overlay', zone === 'image');
+      headerTicking = false;
+    }
+
+    function requestHeaderThemeUpdate() {
+      if (!headerTicking) {
+        headerTicking = true;
+        requestAnimationFrame(updateHeaderTheme);
+      }
+    }
+
+    window.addEventListener('scroll', requestHeaderThemeUpdate, { passive: true });
+    window.addEventListener('resize', requestHeaderThemeUpdate);
+    updateHeaderTheme();
+    updateSiteHeaderHeight();
+
+    const mobileNavToggle = document.getElementById('mobile-nav-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    const mobileNavIcon = document.querySelector('.mobile-nav-toggle-icon');
+    let mobileNavOpen = false;
+
+    const onMobileNavTransitionEnd = (event) => {
+      if (!mobileNav || event.target !== mobileNav || event.propertyName !== 'max-height') return;
+      mobileNav.removeEventListener('transitionend', onMobileNavTransitionEnd);
+      if (!mobileNavOpen) {
+        mobileNav.hidden = true;
+        mobileNav.setAttribute('aria-hidden', 'true');
+      }
+      updateSiteHeaderHeight();
+    };
+
+    function setMobileNavOpen(open) {
+      if (!mobileNavToggle || !mobileNav) return;
+
+      mobileNav.removeEventListener('transitionend', onMobileNavTransitionEnd);
+      mobileNavOpen = open;
+      mobileNavToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      mobileNavToggle.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+      if (mobileNavIcon) {
+        mobileNavIcon.textContent = open ? 'close' : 'menu';
+      }
+      document.body.classList.toggle('mobile-nav-open', open);
+      siteHeader?.classList.toggle('site-header--mobile-nav-open', open);
+
+      if (open) {
+        mobileNav.hidden = false;
+        mobileNav.setAttribute('aria-hidden', 'false');
+        requestAnimationFrame(() => {
+          mobileNav.classList.add('mobile-nav-panel--open');
+          updateSiteHeaderHeight();
+        });
+        mobileNav.addEventListener('transitionend', onMobileNavTransitionEnd);
+        return;
+      }
+
+      mobileNav.classList.remove('mobile-nav-panel--open');
+      mobileNav.addEventListener('transitionend', onMobileNavTransitionEnd);
+      updateSiteHeaderHeight();
+    }
+
+    mobileNavToggle?.addEventListener('click', () => {
+      setMobileNavOpen(!mobileNavOpen);
     });
 
-    document.querySelectorAll("#mobileMenu a").forEach((link) => {
-      link.addEventListener("click", () => {
-        mobileMenu.classList.add("translate-x-full");
+    mobileNav?.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        setMobileNavOpen(false);
       });
     });
 
-    const heroImage = document.getElementById("heroImage");
-    window.addEventListener("scroll", () => {
-      const scrolled = window.pageYOffset;
-      if (heroImage) {
-        heroImage.style.transform = `translateY(${scrolled * 0.3}px)`;
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && mobileNavOpen) {
+        setMobileNavOpen(false);
       }
     });
+
+    window.matchMedia('(min-width: 768px)').addEventListener('change', (event) => {
+      if (event.matches && mobileNavOpen) {
+        setMobileNavOpen(false);
+      }
+    });
+
+    const siteFooter = document.getElementById('site-footer');
+    if (siteHeader && siteFooter) {
+      const footerObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          siteHeader.classList.toggle('header--hidden', entry.isIntersecting);
+        });
+      }, { threshold: 0 });
+
+      footerObserver.observe(siteFooter);
+    }
+
+    if (document.fonts) {
+      document.fonts.ready.then(() => {
+        updateSiteHeaderHeight();
+        requestServiceCardHeightSync();
+      });
+    }
+
+    // Match half-card heights to the wedding card
+    const weddingWrap = document.getElementById('service-card-wedding-wrap');
+    const firstVisitWrap = document.getElementById('service-card-first-wrap');
+    const halfWraps = document.querySelectorAll('[data-service-card-half]');
+    let serviceCardTicking = false;
+
+    function syncServiceCardHeights() {
+      if (!weddingWrap) return;
+
+      halfWraps.forEach((wrap) => {
+        wrap.style.minHeight = '';
+      });
+      if (firstVisitWrap) {
+        firstVisitWrap.style.minHeight = '';
+      }
+
+      if (window.innerWidth < 768) {
+        serviceCardTicking = false;
+        return;
+      }
+
+      const weddingHeight = weddingWrap.offsetHeight;
+      const gap = 24;
+
+      halfWraps.forEach((wrap) => {
+        if (wrap !== weddingWrap) {
+          wrap.style.minHeight = `${weddingHeight}px`;
+        }
+      });
+
+      if (firstVisitWrap) {
+        firstVisitWrap.style.minHeight = `${weddingHeight * 2 + gap}px`;
+      }
+
+      serviceCardTicking = false;
+    }
+
+    function requestServiceCardHeightSync() {
+      if (!serviceCardTicking) {
+        serviceCardTicking = true;
+        requestAnimationFrame(syncServiceCardHeights);
+      }
+    }
+
+    window.addEventListener('load', requestServiceCardHeightSync);
+    window.addEventListener('resize', requestServiceCardHeightSync);
+    requestServiceCardHeightSync();
+
+    // Parallax: only after image section reaches viewport
+    const topImageSection = document.getElementById('top-image-section');
+    const topImageLayer = document.getElementById('top-image-layer');
+
+    function updateTopImageParallax() {
+      if (!topImageSection || !topImageLayer) return;
+      const scrolledIntoSection = Math.max(0, -topImageSection.getBoundingClientRect().top);
+      topImageLayer.style.transform = `translateY(${scrolledIntoSection * 0.1}px)`;
+    }
+
+    window.addEventListener('scroll', updateTopImageParallax, { passive: true });
+    updateTopImageParallax();
+
+    // Mouse follow micro-interaction for hero headline
+    const heroTitle = document.getElementById('hero-headline');
+    if (heroTitle) {
+      window.addEventListener('mousemove', (e) => {
+        const x = (window.innerWidth / 2 - e.pageX) / 100;
+        const y = (window.innerHeight / 2 - e.pageY) / 100;
+        heroTitle.style.transform = `translate(${x}px, ${y}px)`;
+      });
+    }
   </script>
-</body>
-</html>
+</body></html>
